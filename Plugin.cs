@@ -18,7 +18,7 @@ namespace CU_ServerPilot;
 //   - 游戏私有方法用字符串名
 // ============================================================================
 
-[BepInPlugin("com.cuserverpilot", "CU ServerPilot", "0.1.0")]
+[BepInPlugin("com.cuserverpilot", "CU ServerPilot", "0.10.8")]
 [BepInProcess("CasualtiesUnknown.exe")]
 public class Plugin : BaseUnityPlugin
 {
