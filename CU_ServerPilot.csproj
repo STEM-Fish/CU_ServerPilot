@@ -9,7 +9,7 @@
     <TargetFramework>netstandard2.1</TargetFramework>
     <AssemblyName>CU_ServerPilot</AssemblyName>
     <Product>CU ServerPilot - Server Admin Tool</Product>
-    <Version>0.10.8</Version>
+    <Version>0.10.9</Version>
     <LangVersion>latest</LangVersion>
     <RootNamespace>CU_ServerPilot</RootNamespace>
 
