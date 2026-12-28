@@ -1,4 +1,4 @@
-﻿using BepInEx.Configuration;
+using BepInEx.Configuration;
 using UnityEngine;
 
 namespace CU_ServerPilot;
@@ -29,11 +29,19 @@ public static class CombatAssist
         // GetKeyDown：只在按下瞬间触发一次，长按不会重复触发
         if (!Input.GetKeyDown(KeyCode.R)) return;
 
+        var body = PlayerCamera.main?.body;
         var gun = GetMainGun();
         if (gun == null) return;
 
+        // The vanilla PlayerCamera.Update already calls GunRack() for charType==1 when its
+        // "marksmanrack" bind is R (the user rebound it from E to R). Calling TryRack() here as
+        // well would toggle racked=true then immediately false — i.e. two racks per key press.
+        // When the vanilla path owns R, leave it alone and let it do exactly one rack.
+        if (body != null && body.charType == 1 && KeyBinds.GetBind("marksmanrack") == KeyCode.R)
+            return;
+
         gun.TryRack();
-        Plugin.Log.LogInfo("[CU_ServerPilot] R 键：已拉栓");
+        Plugin.Log.LogInfo("[CU_ServerPilot] R 键：已拉栓（CombatAssist）");
     }
 
     private static GunScript GetMainGun()

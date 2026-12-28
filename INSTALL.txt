@@ -1,0 +1,51 @@
+CU_ServerPilot v0.27.29 — 安装说明
+======================================
+
+环境
+----
+- Casualties: Unknown 1.1.0
+- BepInEx 5.4.x（64 位 Mono）
+- Together 5.5.11 与 CUCoreLib 1.2.1（按各自说明先装好）
+- 本包不含源码；只需复制 DLL 与数据文件。
+
+安装
+----
+1. 关闭游戏，备份 BepInEx/plugins 下已有的同名插件。
+2. 把压缩包里的“CU_ServerPilot”文件夹复制到：
+       <游戏安装目录>\BepInEx\plugins\
+   完成后应类似：
+       BepInEx\plugins\CU_ServerPilot.dll
+       BepInEx\plugins\CU_ServerPilot\
+           blocks.zh-CN.json
+           decor.zh-CN.json
+           items.zh-CN.json
+           liquids.zh-CN.json
+           moodles.json
+           translations.zh-CN.json
+           building_map_manifest.json
+           room_blueprints\*.json
+3. 重启游戏。BepInEx 日志出现 [CU_ServerPilot] 加载与 [ProxyWar] installed 即载入成功。
+
+包内文件
+--------
+- CU_ServerPilot.dll：CU ServerPilot 0.27.29 + CU RandomRooms 0.9.5 合并插件。
+- CU_ServerPilot\*.json 与 room_blueprints\：中文名数据、状态、建筑图清单、随机地图内饰模板。
+- README.md / GUNGEAR_PACK.md / PROXYWAR.md / LICENSE / 本说明：文档与许可，均不是源码。
+
+第一次使用
+----------
+- 进游戏主菜单后按 F5 打开“CU ServerPilot”控制面板。
+- 联机：房主建 Host 后，在 F5 → 代理战争 页选择模式并点“随机生成地图并进入”，再开始对局。
+- 调试：F10 = 启动 TEST 房；F9 = 请求 Tutorial / 随机地图（需已有 Host）；也可在 F5 → 随机地图操作。
+- 随机图、建筑地图、存档、装备与代理战争玩法详见随包 README 及分项指南。
+
+注意
+----
+- 不要把自己的 BepInEx/plugins/CU_ServerPilot/saves 目录发给别人；本发布包不包含用户存档。
+- 不安装本插件的原版 Together 客机可参加基础玩法（传送、分队、发装、伤害、胜负等由 Host 端执行）；F5 控制界面、客户端战报 UI、客机本地特殊枪声仍需要本插件。
+- 运行日志：BepInEx\LogOutput.log；游戏日志：%USERPROFILE%\AppData\LocalLow\Orsoniks\CasualtiesUnknown\Player.log。
+- 若从旧版本升级，先备份 saves 与 room_blueprints 自定义模板，再覆盖文件。
+
+SHA256（CU_ServerPilot.dll）
+---------------------------
+C74009144B021F3D5D252B62D50BB6094A408511D4233951D10144BFB4657228

@@ -1,7 +1,7 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
-using KrokoshaCasualtiesMP;
+using Together;
 using Newtonsoft.Json;
 using UnityEngine;
 
@@ -53,7 +53,9 @@ public static class DecorSpawner
         "glowplant", "stoneplant", "ceilingrye", "geotree", "hydreed",
         "leadbush", "cactus", "sandrose", "drybush", "brownshroom",
         "stalagmite", "oilpipe", "spentfuel", "coil", "grabberplant",
-        "bananaplant", "browncap", "rosepod", "roselight", "stalactite"
+        "bananaplant", "browncap", "rosepod", "roselight", "stalactite",
+        // 原版照明灯/发光体也可以手动当装饰摆放；保留它们预制体自带的朝向。
+        "lifepodlight", "emissivecrystal", "mushlight"
     };
 
     private static List<DecorEntry> _decor;
@@ -104,10 +106,15 @@ public static class DecorSpawner
                 ConsoleManager.SendFeedback($"预制体不存在: {e.Name}");
                 return;
             }
-            var go = UnityEngine.Object.Instantiate(prefab, pos, Quaternion.identity);
+            // 不要用 identity 覆盖预制体本身：原版 LifePodLight 的预制体是 Z=180°，
+            // 它因此朝下发光。先取 prefab 原生朝向，再把实际角度广播给客户端。
+            Quaternion baseRot = prefab.transform.rotation;
+            UndoManager.PushUndo("生成装饰");
+            var go = UnityEngine.Object.Instantiate(prefab, pos, baseRot);
             if (go == null) return;
+            float actualZ = go.transform.eulerAngles.z;
             ProcessAsDecor(go);
-            BroadcastAdd(e.Name, pos, 0f);
+            BroadcastAdd(e.Name, pos, actualZ);
             ConsoleManager.SendFeedback($"已生成装饰 [{e.Display}]（无碰撞无重力无交互）");
         }
         catch (Exception ex)
@@ -129,6 +136,7 @@ public static class DecorSpawner
     public static int EraseAtCursor()
     {
         var pos = SpawnTool.GetMouseWorldPos();
+        UndoManager.PushUndo("擦除装饰");
         int n = EraseAt(pos);
         if (n > 0) BroadcastRemove(pos);
         return n;
@@ -178,7 +186,7 @@ public static class DecorSpawner
             if (!CustomMoodles.IsServer()) return;
             string msg = DecorPrefix + JsonConvert.SerializeObject(
                 new DecorPayload { op = "add", id = id, x = pos.x, y = pos.y, rot = rot }, Formatting.None);
-            Chat.Server_ChatAnnouncement(ref msg);
+            Chat.Server_ChatAnnouncement(msg);
         }
         catch (Exception e)
         {
@@ -193,7 +201,7 @@ public static class DecorSpawner
             if (!CustomMoodles.IsServer()) return;
             string msg = DecorPrefix + JsonConvert.SerializeObject(
                 new DecorPayload { op = "remove", x = pos.x, y = pos.y }, Formatting.None);
-            Chat.Server_ChatAnnouncement(ref msg);
+            Chat.Server_ChatAnnouncement(msg);
         }
         catch (Exception e)
         {
@@ -219,7 +227,7 @@ public static class DecorSpawner
             if (list.Count == 0) return;
             string msg = DecorPrefix + JsonConvert.SerializeObject(
                 new DecorPayload { op = "sync", list = list }, Formatting.None);
-            Chat.Server_ChatAnnouncement(ref msg);
+            Chat.Server_ChatAnnouncement(msg);
             Plugin.Log.LogInfo($"[CU_ServerPilot] 装饰全量同步广播: {list.Count} 个");
         }
         catch (Exception e)

@@ -9,7 +9,7 @@ using UnityEngine;
 namespace CU_ServerPilot;
 
 // ============================================================================
-//  VersionCheck - 在线版本检查（v0.10.9）
+//  VersionCheck - 在线版本检查（v0.26.0）
 //  ---------------------------------------------------------------------------
 //  启动 5 秒后**后台线程**请求 GitHub Releases API 的最新版本，与当前版本比较。
 //
@@ -23,7 +23,7 @@ namespace CU_ServerPilot;
 
 public static class VersionCheck
 {
-    public const string CurrentVersion = "0.10.9";
+    public const string CurrentVersion = "0.27.29";
 
     private static readonly string[] Urls =
     {

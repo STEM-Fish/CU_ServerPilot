@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<title>Casualties Unknown cave map base — 1024 × 1024 tiles; 1 unit = 1 tile</title>
+<desc>Blank design grid, y increases upward. Origin axes at block boundary (512,512). No preset zones.</desc>
+<rect width="1024" height="1024" fill="#0B1117"/>
+<g id="subgrid-32" stroke="#1B2A34" stroke-width="1">
+  <path d="M32 0V1024 M0 32H1024"/>
+  <path d="M96 0V1024 M0 96H1024"/>
+  <path d="M160 0V1024 M0 160H1024"/>
+  <path d="M224 0V1024 M0 224H1024"/>
+  <path d="M288 0V1024 M0 288H1024"/>
+  <path d="M352 0V1024 M0 352H1024"/>
+  <path d="M416 0V1024 M0 416H1024"/>
+  <path d="M480 0V1024 M0 480H1024"/>
+  <path d="M544 0V1024 M0 544H1024"/>
+  <path d="M608 0V1024 M0 608H1024"/>
+  <path d="M672 0V1024 M0 672H1024"/>
+  <path d="M736 0V1024 M0 736H1024"/>
+  <path d="M800 0V1024 M0 800H1024"/>
+  <path d="M864 0V1024 M0 864H1024"/>
+  <path d="M928 0V1024 M0 928H1024"/>
+  <path d="M992 0V1024 M0 992H1024"/>
+</g>
+<g id="chunk-grid-64" stroke="#3A5B6E" stroke-width="1">
+  <path d="M64 0V1024 M0 64H1024"/>
+  <path d="M128 0V1024 M0 128H1024"/>
+  <path d="M192 0V1024 M0 192H1024"/>
+  <path d="M320 0V1024 M0 320H1024"/>
+  <path d="M384 0V1024 M0 384H1024"/>
+  <path d="M448 0V1024 M0 448H1024"/>
+  <path d="M576 0V1024 M0 576H1024"/>
+  <path d="M640 0V1024 M0 640H1024"/>
+  <path d="M704 0V1024 M0 704H1024"/>
+  <path d="M832 0V1024 M0 832H1024"/>
+  <path d="M896 0V1024 M0 896H1024"/>
+  <path d="M960 0V1024 M0 960H1024"/>
+</g>
+<g id="quarter-grid-256" stroke="#5D879D" stroke-width="2" shape-rendering="crispEdges">
+  <path d="M256 0V1024 M0 256H1024"/>
+  <path d="M768 0V1024 M0 768H1024"/>
+</g>
+<g id="world-zero-axes" stroke="#D3AE62" stroke-width="2" fill="none">
+  <path d="M512 0V11 M0 512H11"/>
+  <path d="M512 20V31 M20 512H31"/>
+  <path d="M512 40V51 M40 512H51"/>
+  <path d="M512 60V71 M60 512H71"/>
+  <path d="M512 80V91 M80 512H91"/>
+  <path d="M512 100V111 M100 512H111"/>
+  <path d="M512 120V131 M120 512H131"/>
+  <path d="M512 140V151 M140 512H151"/>
+  <path d="M512 160V171 M160 512H171"/>
+  <path d="M512 180V191 M180 512H191"/>
+  <path d="M512 200V211 M200 512H211"/>
+  <path d="M512 220V231 M220 512H231"/>
+  <path d="M512 240V251 M240 512H251"/>
+  <path d="M512 260V271 M260 512H271"/>
+  <path d="M512 280V291 M280 512H291"/>
+  <path d="M512 300V311 M300 512H311"/>
+  <path d="M512 320V331 M320 512H331"/>
+  <path d="M512 340V351 M340 512H351"/>
+  <path d="M512 360V371 M360 512H371"/>
+  <path d="M512 380V391 M380 512H391"/>
+  <path d="M512 400V411 M400 512H411"/>
+  <path d="M512 420V431 M420 512H431"/>
+  <path d="M512 440V451 M440 512H451"/>
+  <path d="M512 460V471 M460 512H471"/>
+  <path d="M512 480V491 M480 512H491"/>
+  <path d="M512 500V511 M500 512H511"/>
+  <path d="M512 520V531 M520 512H531"/>
+  <path d="M512 540V551 M540 512H551"/>
+  <path d="M512 560V571 M560 512H571"/>
+  <path d="M512 580V591 M580 512H591"/>
+  <path d="M512 600V611 M600 512H611"/>
+  <path d="M512 620V631 M620 512H631"/>
+  <path d="M512 640V651 M640 512H651"/>
+  <path d="M512 660V671 M660 512H671"/>
+  <path d="M512 680V691 M680 512H691"/>
+  <path d="M512 700V711 M700 512H711"/>
+  <path d="M512 720V731 M720 512H731"/>
+  <path d="M512 740V751 M740 512H751"/>
+  <path d="M512 760V771 M760 512H771"/>
+  <path d="M512 780V791 M780 512H791"/>
+  <path d="M512 800V811 M800 512H811"/>
+  <path d="M512 820V831 M820 512H831"/>
+  <path d="M512 840V851 M840 512H851"/>
+  <path d="M512 860V871 M860 512H871"/>
+  <path d="M512 880V891 M880 512H891"/>
+  <path d="M512 900V911 M900 512H911"/>
+  <path d="M512 920V931 M920 512H931"/>
+  <path d="M512 940V951 M940 512H951"/>
+  <path d="M512 960V971 M960 512H971"/>
+  <path d="M512 980V991 M980 512H991"/>
+  <path d="M512 1000V1011 M1000 512H1011"/>
+  <path d="M512 1020V1023 M1020 512H1023"/>
+  <circle cx="512" cy="512" r="10"/>
+</g>
+<rect x="1" y="1" width="1022" height="1022" fill="none" stroke="#88A7B8" stroke-width="2"/>
+</svg>

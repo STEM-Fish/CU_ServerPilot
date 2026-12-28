@@ -1,0 +1,206 @@
+seed	1	rooms	68	grid	65	hallCol	0
+ROOM	0	Small_R0C0	Small	132	88	160	112	
+ROOM	1	Small_R0C1	Small	171	88	199	112	
+ROOM	2	XXL_R0C2	XXL	210	88	326	168	
+ROOM	3	Normal_R0C3	Normal	337	88	381	124	
+ROOM	4	Small_R0C4	Small	392	88	420	112	
+ROOM	5	XL_R0C5	XL	431	88	523	156	
+ROOM	6	Small_R0C6	Small	534	88	562	112	
+ROOM	7	XL_R0C7	XL	573	88	665	156	
+ROOM	8	Small_R0C8	Small	677	88	705	112	
+ROOM	9	Normal_R0C9	Normal	717	88	761	124	
+ROOM	10	Normal_R0C10	Normal	773	88	817	124	
+ROOM	11	Large_R0C11	Large	828	88	892	140	
+ROOM	12	Small_R1C0	Small	132	258	160	282	
+ROOM	13	Normal_R1C1	Normal	170	258	214	294	
+ROOM	14	Small_R1C2	Small	224	258	252	282	
+ROOM	15	Normal_R1C3	Normal	262	258	306	294	
+ROOM	16	Small_R1C4	Small	316	258	344	282	
+ROOM	17	Normal_R1C5	Normal	354	258	398	294	
+ROOM	18	Large_R1C6	Large	409	258	473	310	
+ROOM	19	Small_R1C7	Small	483	258	511	282	
+ROOM	20	Small_R1C8	Small	521	258	549	282	
+ROOM	21	Small_R1C9	Small	560	258	588	282	
+ROOM	22	XXL_R1C10	XXL	599	258	715	338	
+ROOM	23	XL_R1C11	XL	726	258	818	326	
+ROOM	24	Large_R1C12	Large	828	258	892	310	
+ROOM	25	Normal_R2C0	Normal	132	428	176	464	
+ROOM	26	Small_R2C1	Small	186	428	214	452	
+ROOM	27	Large_R2C2	Large	224	428	288	480	
+ROOM	28	XL_R2C3	XL	298	428	390	496	
+ROOM	29	Small_R2C4	Small	401	428	429	452	
+ROOM	30	XXL_R2C5	XXL	439	428	555	508	
+ROOM	31	Small_R2C6	Small	566	428	594	452	
+ROOM	32	Large_R2C7	Large	604	428	668	480	
+ROOM	33	Normal_R2C8	Normal	678	428	722	464	
+ROOM	34	Normal_R2C9	Normal	732	428	776	464	
+ROOM	35	Small_R2C10	Small	787	428	815	452	
+ROOM	36	Small_R2C11	Small	825	428	853	452	
+ROOM	37	Small_R2C12	Small	864	428	892	452	
+ROOM	38	Small_R3C0	Small	132	598	160	622	
+ROOM	39	Small_R3C1	Small	173	598	201	622	
+ROOM	40	Small_R3C2	Small	213	598	241	622	
+ROOM	41	Small_R3C3	Small	254	598	282	622	
+ROOM	42	Large_R3C4	Large	295	598	359	650	
+ROOM	43	XL_R3C5	XL	372	598	464	666	
+ROOM	44	XXL_R3C6	XXL	477	598	593	678	
+ROOM	45	Small_R3C7	Small	606	598	634	622	
+ROOM	46	Small_R3C8	Small	646	598	674	622	
+ROOM	47	Small_R3C9	Small	686	598	714	622	
+ROOM	48	Normal_R3C10	Normal	726	598	770	634	
+ROOM	49	Small_R3C11	Small	783	598	811	622	
+ROOM	50	Small_R3C12	Small	823	598	851	622	
+ROOM	51	Small_R3C13	Small	864	598	892	622	
+ROOM	52	Small_R4C0	Small	132	768	160	792	
+ROOM	53	Large_R4C1	Large	173	768	237	820	
+ROOM	54	Small_R4C2	Small	250	768	278	792	
+ROOM	55	XXL_R4C3	XXL	291	768	407	848	
+ROOM	56	Small_R4C4	Small	420	768	448	792	
+ROOM	57	Small_R4C5	Small	461	768	489	792	
+ROOM	58	Small_R4C6	Small	502	768	530	792	
+ROOM	59	Normal_R4C7	Normal	543	768	587	804	
+ROOM	60	Small_R4C8	Small	600	768	628	792	
+ROOM	61	Small_R4C9	Small	641	768	669	792	
+ROOM	62	XL_R4C10	XL	682	768	774	836	
+ROOM	63	Small_R4C11	Small	787	768	815	792	
+ROOM	64	Large_R4C12	Large	828	768	892	820	
+ROOM	65	Blue Spawn		28	428	124	454	
+ROOM	66	Red Spawn		900	428	996	454	
+ROOM	67	Lounge		8	928	1016	1016	
+LINK	15	16	Walk	304	317	260	12
+LINK	30	31	Crawl	553	567	430	2
+LINK	5	6	Walk	521	535	90	10
+LINK	0	1	Walk	158	172	90	9
+LINK	16	17	Walk	342	355	260	8
+LINK	20	21	Walk	547	561	260	8
+LINK	52	53	Walk	158	174	770	8
+LINK	46	47	Walk	672	687	600	10
+LINK	22	23	Walk	713	727	260	12
+LINK	23	24	Walk	816	829	260	8
+LINK	44	45	Walk	591	607	600	8
+LINK	60	61	Walk	626	642	770	8
+LINK	63	64	Walk	813	829	770	9
+LINK	61	62	Walk	667	683	770	8
+LINK	21	22	Crouch	586	600	260	4
+LINK	4	5	Walk	418	432	90	10
+LINK	37	66	Walk	890	901	430	9
+LINK	32	33	Walk	666	679	430	9
+LINK	14	15	Barbed	250	263	260	8
+LINK	12	13	Walk	158	171	260	10
+LINK	19	20	Barbed	509	522	260	10
+LINK	59	60	Walk	585	601	770	8
+LINK	48	49	Walk	768	784	600	10
+LINK	25	26	Walk	174	187	430	8
+LINK	35	36	Walk	813	826	430	11
+LINK	7	8	Walk	663	678	90	10
+LINK	50	51	Walk	849	865	600	9
+LINK	3	4	Walk	379	393	90	11
+LINK	33	34	Walk	720	733	430	12
+LINK	34	35	Walk	774	788	430	9
+LINK	53	54	Walk	235	251	770	9
+LINK	26	27	Walk	212	225	430	10
+LINK	1	2	Walk	197	211	90	12
+LINK	17	18	Crouch	396	410	260	4
+LINK	47	48	Walk	712	727	600	9
+LINK	57	58	Crawl	487	503	770	2
+LINK	9	10	Walk	759	774	90	9
+LINK	10	11	Walk	815	829	90	8
+LINK	38	39	Crawl	158	174	600	2
+LINK	29	30	Walk	427	440	430	10
+LINK	40	41	Walk	239	255	600	8
+LINK	31	32	Walk	592	605	430	9
+LINK	65	25	Walk	122	133	430	9
+LINK	43	44	Walk	462	478	600	11
+LINK	55	56	Barbed	405	421	770	12
+LINK	18	19	Walk	471	484	260	8
+LINK	58	59	Walk	528	544	770	11
+LINK	56	57	Walk	446	462	770	12
+LINK	8	9	Walk	703	718	90	8
+LINK	27	28	Walk	286	299	430	10
+LINK	6	7	Crouch	560	574	90	4
+LINK	13	14	Crouch	212	225	260	4
+LINK	42	43	Walk	357	373	600	11
+LINK	41	42	Crouch	280	296	600	4
+LINK	62	63	Walk	772	788	770	11
+LINK	36	50	Rope	842	846	430	170
+LINK	0	12	Rope	137	141	90	170
+LINK	37	51	Rope	883	887	430	170
+LINK	35	49	Rope	792	796	430	170
+LINK	26	39	Rope	191	195	430	170
+LINK	46	61	Rope	652	656	600	170
+LINK	41	54	Rope	267	271	600	170
+LINK	38	52	Rope	150	154	600	170
+LINK	6	20	Rope	539	543	90	170
+LINK	45	60	Rope	614	618	600	170
+LINK	21	31	Rope	578	582	260	170
+ROPE	36	50	332.5	-82	90	842	5	430	600
+ROPE	0	12	-372.5	-422	-250	137	5	90	260
+ROPE	37	51	373.5	-82	90	883	5	430	600
+ROPE	35	49	282.5	-82	90	792	5	430	600
+ROPE	26	39	-318.5	-82	90	191	5	430	600
+ROPE	46	61	142.5	88	260	652	5	600	770
+ROPE	41	54	-242.5	88	260	267	5	600	770
+ROPE	38	52	-359.5	88	260	150	5	600	770
+ROPE	6	20	29.5	-422	-250	539	5	90	260
+ROPE	45	60	104.5	88	260	614	5	600	770
+ROPE	21	31	68.5	-252	-80	578	5	260	430
+VENT	50	21	564	566	90	260	3	170
+VENT	33	29	404	406	260	430	3	170
+FENCE	18	-255	-247.2
+FENCE	20	4	-247.2
+FENCE	44	-98.5	262.8
+ENT	lifepodlight	corridor_lamp	-200.5	-241.5	311	259	False	0
+ENT	lifepodlight	corridor_lamp	48.5	-81.5	560	429	False	0
+ENT	lifepodlight	corridor_lamp	16.5	-413.5	528	89	False	0
+ENT	lifepodlight	corridor_lamp	-346.5	-414.5	165	89	False	0
+ENT	lifepodlight	corridor_lamp	-162.5	-245.5	349	259	False	0
+ENT	lifepodlight	corridor_lamp	42.5	-245.5	554	259	False	0
+ENT	lifepodlight	corridor_lamp	-345.5	264.5	166	769	False	0
+ENT	lifepodlight	corridor_lamp	168.5	96.5	680	599	False	0
+ENT	lifepodlight	corridor_lamp	208.5	-241.5	720	259	False	0
+ENT	lifepodlight	corridor_lamp	311.5	-245.5	823	259	False	0
+ENT	lifepodlight	corridor_lamp	87.5	94.5	599	599	False	0
+ENT	lifepodlight	corridor_lamp	122.5	264.5	634	769	False	0
+ENT	lifepodlight	corridor_lamp	309.5	265.5	821	769	False	0
+ENT	lifepodlight	corridor_lamp	163.5	264.5	675	769	False	0
+ENT	lifepodlight	corridor_lamp	81.5	-250.5	593	259	False	0
+ENT	lifepodlight	corridor_lamp	-86.5	-413.5	425	89	False	0
+ENT	lifepodlight	corridor_lamp	384.5	-74.5	896	429	False	0
+ENT	lifepodlight	corridor_lamp	161.5	-74.5	673	429	False	0
+ENT	lifepodlight	corridor_lamp	-254.5	-245.5	257	259	False	0
+ENT	lifepodlight	corridor_lamp	-346.5	-243.5	165	259	False	0
+ENT	lifepodlight	corridor_lamp	4.5	-243.5	516	259	False	0
+ENT	lifepodlight	corridor_lamp	81.5	264.5	593	769	False	0
+ENT	lifepodlight	corridor_lamp	264.5	96.5	776	599	False	0
+ENT	lifepodlight	corridor_lamp	-330.5	-75.5	181	429	False	0
+ENT	lifepodlight	corridor_lamp	308.5	-72.5	820	429	False	0
+ENT	lifepodlight	corridor_lamp	159.5	-413.5	671	89	False	0
+ENT	lifepodlight	corridor_lamp	345.5	95.5	857	599	False	0
+ENT	lifepodlight	corridor_lamp	-125.5	-412.5	386	89	False	0
+ENT	lifepodlight	corridor_lamp	215.5	-71.5	727	429	False	0
+ENT	lifepodlight	corridor_lamp	269.5	-74.5	781	429	False	0
+ENT	lifepodlight	corridor_lamp	-268.5	265.5	243	769	False	0
+ENT	lifepodlight	corridor_lamp	-292.5	-73.5	219	429	False	0
+ENT	lifepodlight	corridor_lamp	-307.5	-411.5	204	89	False	0
+ENT	lifepodlight	corridor_lamp	-108.5	-250.5	403	259	False	0
+ENT	lifepodlight	corridor_lamp	208.5	95.5	720	599	False	0
+ENT	lifepodlight	corridor_lamp	-16.5	258.5	495	769	False	0
+ENT	lifepodlight	corridor_lamp	255.5	-414.5	767	89	False	0
+ENT	lifepodlight	corridor_lamp	310.5	-415.5	822	89	False	0
+ENT	lifepodlight	corridor_lamp	-345.5	88.5	166	599	False	0
+ENT	lifepodlight	corridor_lamp	-77.5	-73.5	434	429	False	0
+ENT	lifepodlight	corridor_lamp	-264.5	94.5	247	599	False	0
+ENT	lifepodlight	corridor_lamp	87.5	-74.5	599	429	False	0
+ENT	lifepodlight	corridor_lamp	-383.5	-74.5	128	429	False	0
+ENT	lifepodlight	corridor_lamp	-41.5	97.5	470	599	False	0
+ENT	lifepodlight	corridor_lamp	-98.5	268.5	413	769	False	0
+ENT	lifepodlight	corridor_lamp	-33.5	-245.5	478	259	False	0
+ENT	lifepodlight	corridor_lamp	24.5	267.5	536	769	False	0
+ENT	lifepodlight	corridor_lamp	-57.5	268.5	454	769	False	0
+ENT	lifepodlight	corridor_lamp	199.5	-415.5	711	89	False	0
+ENT	lifepodlight	corridor_lamp	-218.5	-73.5	293	429	False	0
+ENT	lifepodlight	corridor_lamp	55.5	-420.5	567	89	False	0
+ENT	lifepodlight	corridor_lamp	-292.5	-250.5	219	259	False	0
+ENT	lifepodlight	corridor_lamp	-146.5	97.5	365	599	False	0
+ENT	lifepodlight	corridor_lamp	-223.5	89.5	288	599	False	0
+ENT	lifepodlight	corridor_lamp	268.5	267.5	780	769	False	0

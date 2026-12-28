@@ -1,0 +1,27 @@
+{
+  "schema": "cu_building_map_rooms/v1",
+  "saveName": "building_map_blank",
+  "width": 1024, "height": 1024, "tileToWorldOffset": -512,
+  "note": "x0/y0 inclusive; x1/y1 exclusive tile indices. Author room interiors are [innerX0..innerX1-1] x [floor..innerY1-1]. Blank canvas = 16 author rooms only.",
+  "rooms": [
+    {"id":0,"name":"BlueSpawn","tier":"Spawn","label":"出生点","authorRoom":false,"row":0,"col":0,"x0":28,"y0":427,"x1":124,"y1":453,"floor":429,"innerX0":30,"innerY1":451,"outerW":96,"outerH":26,"centerWorldX":-436,"centerWorldY":-72},
+    {"id":1,"name":"RedSpawn","tier":"Spawn","label":"出生点","authorRoom":false,"row":0,"col":1,"x0":900,"y0":427,"x1":996,"y1":453,"floor":429,"innerX0":902,"innerY1":451,"outerW":96,"outerH":26,"centerWorldX":436,"centerWorldY":-72},
+    {"id":2,"name":"AuthorLounge","tier":"Lounge","label":"观战区","authorRoom":false,"row":0,"col":0,"x0":8,"y0":928,"x1":1016,"y1":1016,"floor":930,"innerX0":10,"innerY1":1014,"outerW":1008,"outerH":88,"centerWorldX":0,"centerWorldY":460},
+    {"id":3,"name":"S1","tier":"Small","label":"小","authorRoom":true,"row":0,"col":0,"x0":288,"y0":158,"x1":316,"y1":182,"floor":160,"innerX0":290,"innerY1":180,"outerW":28,"outerH":24,"centerWorldX":-210,"centerWorldY":-342},
+    {"id":4,"name":"S2","tier":"Small","label":"小","authorRoom":true,"row":0,"col":1,"x0":428,"y0":158,"x1":456,"y1":182,"floor":160,"innerX0":430,"innerY1":180,"outerW":28,"outerH":24,"centerWorldX":-70,"centerWorldY":-342},
+    {"id":5,"name":"S3","tier":"Small","label":"小","authorRoom":true,"row":0,"col":2,"x0":568,"y0":158,"x1":596,"y1":182,"floor":160,"innerX0":570,"innerY1":180,"outerW":28,"outerH":24,"centerWorldX":70,"centerWorldY":-342},
+    {"id":6,"name":"S4","tier":"Small","label":"小","authorRoom":true,"row":0,"col":3,"x0":708,"y0":158,"x1":736,"y1":182,"floor":160,"innerX0":710,"innerY1":180,"outerW":28,"outerH":24,"centerWorldX":210,"centerWorldY":-342},
+    {"id":7,"name":"M1","tier":"Normal","label":"中","authorRoom":true,"row":1,"col":0,"x0":280,"y0":332,"x1":324,"y1":368,"floor":334,"innerX0":282,"innerY1":366,"outerW":44,"outerH":36,"centerWorldX":-210,"centerWorldY":-162},
+    {"id":8,"name":"M2","tier":"Normal","label":"中","authorRoom":true,"row":1,"col":1,"x0":420,"y0":332,"x1":464,"y1":368,"floor":334,"innerX0":422,"innerY1":366,"outerW":44,"outerH":36,"centerWorldX":-70,"centerWorldY":-162},
+    {"id":9,"name":"M3","tier":"Normal","label":"中","authorRoom":true,"row":1,"col":2,"x0":560,"y0":332,"x1":604,"y1":368,"floor":334,"innerX0":562,"innerY1":366,"outerW":44,"outerH":36,"centerWorldX":70,"centerWorldY":-162},
+    {"id":10,"name":"M4","tier":"Normal","label":"中","authorRoom":true,"row":1,"col":3,"x0":700,"y0":332,"x1":744,"y1":368,"floor":334,"innerX0":702,"innerY1":366,"outerW":44,"outerH":36,"centerWorldX":210,"centerWorldY":-162},
+    {"id":11,"name":"L1","tier":"Large","label":"大","authorRoom":true,"row":2,"col":0,"x0":270,"y0":504,"x1":334,"y1":556,"floor":506,"innerX0":272,"innerY1":554,"outerW":64,"outerH":52,"centerWorldX":-210,"centerWorldY":18},
+    {"id":12,"name":"L2","tier":"Large","label":"大","authorRoom":true,"row":2,"col":1,"x0":410,"y0":504,"x1":474,"y1":556,"floor":506,"innerX0":412,"innerY1":554,"outerW":64,"outerH":52,"centerWorldX":-70,"centerWorldY":18},
+    {"id":13,"name":"L3","tier":"Large","label":"大","authorRoom":true,"row":2,"col":2,"x0":550,"y0":504,"x1":614,"y1":556,"floor":506,"innerX0":552,"innerY1":554,"outerW":64,"outerH":52,"centerWorldX":70,"centerWorldY":18},
+    {"id":14,"name":"L4","tier":"Large","label":"大","authorRoom":true,"row":2,"col":3,"x0":690,"y0":504,"x1":754,"y1":556,"floor":506,"innerX0":692,"innerY1":554,"outerW":64,"outerH":52,"centerWorldX":210,"centerWorldY":18},
+    {"id":15,"name":"H1","tier":"XXL","label":"特大","authorRoom":true,"row":3,"col":0,"x0":244,"y0":670,"x1":360,"y1":750,"floor":672,"innerX0":246,"innerY1":748,"outerW":116,"outerH":80,"centerWorldX":-210,"centerWorldY":198},
+    {"id":16,"name":"H2","tier":"XXL","label":"特大","authorRoom":true,"row":3,"col":1,"x0":384,"y0":670,"x1":500,"y1":750,"floor":672,"innerX0":386,"innerY1":748,"outerW":116,"outerH":80,"centerWorldX":-70,"centerWorldY":198},
+    {"id":17,"name":"H3","tier":"XXL","label":"特大","authorRoom":true,"row":3,"col":2,"x0":524,"y0":670,"x1":640,"y1":750,"floor":672,"innerX0":526,"innerY1":748,"outerW":116,"outerH":80,"centerWorldX":70,"centerWorldY":198},
+    {"id":18,"name":"H4","tier":"XXL","label":"特大","authorRoom":true,"row":3,"col":3,"x0":664,"y0":670,"x1":780,"y1":750,"floor":672,"innerX0":666,"innerY1":748,"outerW":116,"outerH":80,"centerWorldX":210,"centerWorldY":198}
+  ]
+}

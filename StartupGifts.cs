@@ -81,9 +81,9 @@ public static class StartupGifts
     {
         try
         {
-            var local = KrokoshaCasualtiesMP.NetPlayer.LOCAL_PLAYER;
-            if (local != null && !string.IsNullOrEmpty(local.playername))
-                return "p:" + local.playername;
+            var local = Together.ScavPlayer.LocalPlayer;
+            if (local != null && !string.IsNullOrEmpty(local.playerName))
+                return "p:" + local.playerName;
         }
         catch { /* 单机无 KrokMP */ }
         var body = cam?.body;

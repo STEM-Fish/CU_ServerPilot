@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\RandomRooms\ArenaGenerator.cs" Link="ArenaGenerator.cs" />
+    <Compile Include="..\RandomRooms\ArenaDecor.cs" Link="ArenaDecor.cs" />
+    <Compile Include="..\RandomRooms\BuildingMapGenerator.cs" Link="BuildingMapGenerator.cs" />
+    <Compile Include="..\RandomRooms\BlueprintLibrary.cs" Link="BlueprintLibrary.cs" />
+    <Compile Include="..\RandomRooms\BlueprintPlacer.cs" Link="BlueprintPlacer.cs" />
+    <Compile Include="..\RandomRooms\RoomBlueprintStore.cs" Link="RoomBlueprintStore.cs" />
+    <Reference Include="Newtonsoft.Json"><HintPath>D:\Steam\steamapps\common\Casualties Unknown\CasualtiesUnknown_Data\Managed\Newtonsoft.Json.dll</HintPath></Reference>
+    <Compile Include="Program.cs" />
+  </ItemGroup>
+</Project>

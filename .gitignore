@@ -15,3 +15,7 @@ obj/
 # 系统
 Thumbs.db
 .DS_Store
+
+# 不提交的本地备份 / 大型中间图（可从仓库资产或脚本再生成）
+Assets/GunAudio/peak*/
+design/*.ppm

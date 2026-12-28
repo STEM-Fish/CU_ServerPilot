@@ -6,7 +6,7 @@ using System.Reflection;
 using BepInEx;
 using BepInEx.Configuration;
 using HarmonyLib;
-using KrokoshaCasualtiesMP;
+using Together;
 using Newtonsoft.Json;
 using UnityEngine;
 
@@ -116,7 +116,7 @@ public static class CustomMoodles
 
     public static bool IsServer()
     {
-        try { return KrokoshaScavMultiplayer.is_server || KrokoshaScavMultiplayer.is_dedicated_server; }
+        try { return Net.IsRunning && Net.IsServer; }
         catch { return true; }
     }
 
@@ -152,7 +152,7 @@ public static class CustomMoodles
             if (list.Count == 0) return;
             string payload = CuspPrefix + JsonConvert.SerializeObject(new MoodlePayload { target = target, ids = list }, Formatting.None);
             string msg = payload;
-            Chat.Server_ChatAnnouncement(ref msg);
+            Chat.Server_ChatAnnouncement(msg);
             Plugin.Log.LogInfo($"[CU_ServerPilot] 已广播状态同步: target={target}, ids=[{string.Join(",", list)}]");
         }
         catch (Exception e)
@@ -250,8 +250,8 @@ public static class CustomMoodles
         if (body == null) return "";
         try
         {
-            var local = NetPlayer.LOCAL_PLAYER;
-            if (local != null && !string.IsNullOrEmpty(local.playername)) return "p:" + local.playername;
+            var local = ScavPlayer.LocalPlayer;
+            if (local != null && !string.IsNullOrEmpty(local.playerName)) return "p:" + local.playerName;
         }
         catch { }
         return "b:" + body.name;
@@ -262,12 +262,12 @@ public static class CustomMoodles
     {
         try
         {
-            var local = NetPlayer.LOCAL_PLAYER;
-            if (local != null && !string.IsNullOrEmpty(local.playername)) return local.playername;
+            var local = ScavPlayer.LocalPlayer;
+            if (local != null && !string.IsNullOrEmpty(local.playerName)) return local.playerName;
             var players = ServerMain.AllPlayersExceptHost;
             if (players != null)
                 foreach (var p in players)
-                    if (p?.body == body && !string.IsNullOrEmpty(p.playername)) return p.playername;
+                    if (p?.body == body && !string.IsNullOrEmpty(p.playerName)) return p.playerName;
         }
         catch { }
         return null;

@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.IO;
@@ -24,6 +24,22 @@ public static class ItemCatalog
 {
     private static List<string> _items;
     private static float _lastTry = -999f;
+    private static readonly List<string> _extraItems = new List<string>();
+
+    // 运行期 CUCoreLib 自定义物品（GunGearPack 注册的枪/护甲）。即使原版目录已缓存也立刻并入。
+    public static void AddExtraItems(IEnumerable<string> ids)
+    {
+        if (ids == null) return;
+        foreach (string id in ids)
+            if (!string.IsNullOrEmpty(id) && !_extraItems.Contains(id, StringComparer.OrdinalIgnoreCase))
+                _extraItems.Add(id);
+        if (_items != null)
+        {
+            foreach (string id in _extraItems)
+                if (!_items.Contains(id, StringComparer.OrdinalIgnoreCase)) _items.Add(id);
+            _items = _items.OrderBy(x => x, StringComparer.OrdinalIgnoreCase).ToList();
+        }
+    }
 
     public static List<string> GetAllItems()
     {
@@ -82,6 +98,7 @@ public static class ItemCatalog
             Plugin.Log.LogWarning($"[CU_ServerPilot] 读取物品表失败: {e.Message}");
         }
 
+        foreach (string id in _extraItems) set.Add(id);
         var result = set.OrderBy(x => x, StringComparer.OrdinalIgnoreCase).ToList();
         return result;
     }

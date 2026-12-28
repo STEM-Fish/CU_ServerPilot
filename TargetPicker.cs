@@ -1,6 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
-using KrokoshaCasualtiesMP;
+using Together;
 using UnityEngine;
 
 namespace CU_ServerPilot;
@@ -37,9 +37,9 @@ public static class TargetPicker
         var list = new List<string>();
         try
         {
-            var local = NetPlayer.LOCAL_PLAYER;
-            if (local != null && !string.IsNullOrEmpty(local.playername))
-                list.Add("@" + local.playername);
+            var local = ScavPlayer.LocalPlayer;
+            if (local != null && !string.IsNullOrEmpty(local.playerName))
+                list.Add("@" + local.playerName);
             else
                 list.Add("@本机");
         }
@@ -57,8 +57,8 @@ public static class TargetPicker
             {
                 foreach (var p in players)
                 {
-                    if (p == null || string.IsNullOrEmpty(p.playername)) continue;
-                    if (!list.Contains(p.playername)) list.Add(p.playername);
+                    if (p == null || string.IsNullOrEmpty(p.playerName)) continue;
+                    if (!list.Contains(p.playerName)) list.Add(p.playerName);
                 }
             }
         }
@@ -102,8 +102,8 @@ public static class TargetPicker
             }
             try
             {
-                var local = NetPlayer.LOCAL_PLAYER;
-                if (local != null && string.Equals(local.playername, name, StringComparison.OrdinalIgnoreCase))
+                var local = ScavPlayer.LocalPlayer;
+                if (local != null && string.Equals(local.playerName, name, StringComparison.OrdinalIgnoreCase))
                 {
                     var b = PlayerCamera.main?.body;
                     if (b != null) bodies.Add(b);
@@ -121,7 +121,7 @@ public static class TargetPicker
             var players = ServerMain.AllPlayersExceptHost;
             if (players != null)
                 foreach (var p in players)
-                    if (p?.body != null && string.Equals(p.playername, target, StringComparison.OrdinalIgnoreCase))
+                    if (p?.body != null && string.Equals(p.playerName, target, StringComparison.OrdinalIgnoreCase))
                         bodies.Add(p.body);
         }
         catch { }

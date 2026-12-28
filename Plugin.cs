@@ -1,4 +1,4 @@
-﻿using BepInEx;
+using BepInEx;
 using BepInEx.Logging;
 using UnityEngine;
 
@@ -18,7 +18,7 @@ namespace CU_ServerPilot;
 //   - 游戏私有方法用字符串名
 // ============================================================================
 
-[BepInPlugin("com.cuserverpilot", "CU ServerPilot", "0.10.9")]
+[BepInPlugin("com.cuserverpilot", "CU ServerPilot", "0.27.29")]
 [BepInProcess("CasualtiesUnknown.exe")]
 public class Plugin : BaseUnityPlugin
 {
@@ -41,6 +41,7 @@ public class Plugin : BaseUnityPlugin
         MoodleClient.Init(this);
         DecorClient.Init(this);
         CombatAssist.Init(this);
+        ProxyWar.Init();
 
         Log.LogInfo("[CU_ServerPilot] 加载完成（v" + VersionCheck.CurrentVersion + "）。聊天输入 /sphelp 查看命令");
     }
@@ -48,6 +49,8 @@ public class Plugin : BaseUnityPlugin
     private void Update()
     {
         CombatAssist.Update();
+        GunGearPack.Update();
+        ProxyWar.Update();
         ModUI.Update();
         BiomeBalance.Update();
         DecorSpawner.Update();
@@ -67,5 +70,6 @@ public class Plugin : BaseUnityPlugin
             ModUI.ToggleVisible();
 
         ModUI.Draw();
+        ModUI.DrawWorldPreview();
     }
 }

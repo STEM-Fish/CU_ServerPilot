@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.IO;
 using BepInEx;
@@ -23,8 +23,43 @@ public static class Translations
     private static Dictionary<string, string> _decors;
     private static bool _loaded;
 
-    public static string ItemName(string id) { Ensure(); return Lookup(_items, id); }
-    public static string LiquidName(string id) { Ensure(); return Lookup(_liquids, id); }
+    public static string ItemName(string id)
+    {
+        Ensure();
+        string name = Lookup(_items, id);
+        if (!string.Equals(name, id, StringComparison.Ordinal)) return name;
+        // 没有手工覆盖时，用游戏原版为当前语言准备的名字（Item.SetupItems 的 fullName 同源）。
+        try { string loc = Locale.GetItem(id); if (!string.IsNullOrEmpty(loc)) return loc; }
+        catch { /* 原版表尚未就绪时退回 id */ }
+        return id;
+    }
+
+    // 运行期注册的自定义物品（GunGearPack 等）中文名；在 JSON/Locale 查询之前生效。
+    public static void RegisterItemName(string id, string name)
+    {
+        if (string.IsNullOrEmpty(id) || string.IsNullOrEmpty(name)) return;
+        Ensure();
+        if (_items == null) _items = new Dictionary<string, string>();
+        _items[id] = name;
+    }
+
+    public static string LiquidName(string id)
+    {
+        Ensure();
+        string name = Lookup(_liquids, id);
+        if (!string.Equals(name, id, StringComparison.Ordinal)) return name;
+        // Liquids.Registry 的 key 不等同显示 key：例如 water 的 localeName 是 cleanwater。
+        try
+        {
+            if (!string.IsNullOrEmpty(id) && Liquids.Registry != null && Liquids.Registry.TryGetValue(id, out var lt) && lt != null)
+            {
+                string loc = Locale.GetOther(lt.localeName);
+                if (!string.IsNullOrEmpty(loc)) return loc;
+            }
+        }
+        catch { /* 退回 id */ }
+        return id;
+    }
     public static string BlockName(string name) { Ensure(); return Lookup(_blocks, name); }
     public static string DecorName(string name) { Ensure(); return Lookup(_decors, name); }
 

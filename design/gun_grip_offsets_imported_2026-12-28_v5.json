@@ -1,0 +1,79 @@
+{
+  "schema": "cu_serverpilot.gun_grip.v2",
+  "game": "Casualties Unknown 1.1.0",
+  "mod": "CU_ServerPilot 0.27.17",
+  "exportedAt": "2026-12-28T05:09:12.690Z",
+  "note": "screenOffsets = right/up world-space offset from the hand-slot InventorySlot origin for a right-facing character/gun. visualOffsets = item.transform.localPosition = R(-3.4 deg)*MirrorX^T * screenOffsets, the values to apply as each gun's final VisualOffset. The R(-3.4 deg)*MirrorX slot basis is measured from the right-aim pose (pose dbg: parentEuler 86.2 at itemEuler 3.2; euler 90.5 at 7.5). do not add HandArtOffset again.",
+  "preview": {
+    "width": 660,
+    "height": 360,
+    "pxPerWorld": 23.73,
+    "anchorX": 497.2,
+    "anchorY": 162.6,
+    "characterFacing": "right"
+  },
+  "slotBasis": {
+    "degrees": -3.4,
+    "mirrorX": true,
+    "localXWorld": [
+      -0.9982398279237653,
+      0.05930637357596162
+    ],
+    "localYWorld": [
+      0.05930637357596162,
+      0.9982398279237653
+    ]
+  },
+  "screenOffsets": {
+    "ak101skp": {
+      "x": 2,
+      "y": 2
+    },
+    "as_val": {
+      "x": 2,
+      "y": 2
+    },
+    "m4a1": {
+      "x": 2,
+      "y": 2
+    },
+    "m4car": {
+      "x": 2,
+      "y": 2
+    }
+  },
+  "visualOffsets": {
+    "ak101skp": {
+      "x": -1.87787,
+      "y": 2.11509,
+      "deltaFromInitial": {
+        "x": 2.279,
+        "y": 3.6056
+      }
+    },
+    "as_val": {
+      "x": -1.87787,
+      "y": 2.11509,
+      "deltaFromInitial": {
+        "x": 2.4399,
+        "y": 3.4935
+      }
+    },
+    "m4a1": {
+      "x": -1.87787,
+      "y": 2.11509,
+      "deltaFromInitial": {
+        "x": 2.5558,
+        "y": 3.3565
+      }
+    },
+    "m4car": {
+      "x": -1.87787,
+      "y": 2.11509,
+      "deltaFromInitial": {
+        "x": 2.9507,
+        "y": 3.2811
+      }
+    }
+  }
+}

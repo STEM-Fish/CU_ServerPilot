@@ -1,0 +1,49 @@
+{
+  "schema": "cu_serverpilot.gun_grip.v1",
+  "game": "Casualties Unknown 1.1.0",
+  "mod": "CU_ServerPilot 0.27.13",
+  "exportedAt": "2026-12-27T14:11:54.159Z",
+  "note": "VisualOffset is item.transform.localPosition relative to the hand InventorySlot transform origin, in world units. Character/gun face right; rotation 0. Apply these values verbatim as each gun final VisualOffset (already includes grip pixel alignment and painted-glove anchor).",
+  "preview": {
+    "width": 660,
+    "height": 360,
+    "pxPerWorld": 23.73,
+    "anchorX": 497.2,
+    "anchorY": 162.6,
+    "characterFacing": "right"
+  },
+  "visualOffsets": {
+    "ak101skp": {
+      "x": -0.512,
+      "y": -1.488,
+      "deltaFromDefault": {
+        "x": -0.233,
+        "y": 0.1176
+      }
+    },
+    "as_val": {
+      "x": -0.789,
+      "y": -1.313,
+      "deltaFromDefault": {
+        "x": -0.3491,
+        "y": 0.1805
+      }
+    },
+    "m4a1": {
+      "x": -0.847,
+      "y": -1.197,
+      "deltaFromDefault": {
+        "x": -0.2912,
+        "y": 0.1595
+      }
+    },
+    "m4car": {
+      "x": -1.109,
+      "y": -1.167,
+      "deltaFromDefault": {
+        "x": -0.1583,
+        "y": 0.1141
+      }
+    }
+  }
+}

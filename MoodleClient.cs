@@ -4,7 +4,7 @@ using System.Linq;
 using System.Reflection;
 using BepInEx.Configuration;
 using HarmonyLib;
-using KrokoshaCasualtiesMP;
+using Together;
 using Newtonsoft.Json;
 using UnityEngine;
 
@@ -116,8 +116,8 @@ public static class MoodleClient
     {
         try
         {
-            var local = NetPlayer.LOCAL_PLAYER;
-            if (local != null && !string.IsNullOrEmpty(local.playername)) return local.playername;
+            var local = ScavPlayer.LocalPlayer;
+            if (local != null && !string.IsNullOrEmpty(local.playerName)) return local.playerName;
         }
         catch { }
         return PlayerCamera.main?.body?.name ?? "";

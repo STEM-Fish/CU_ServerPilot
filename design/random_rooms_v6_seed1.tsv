@@ -1,0 +1,1091 @@
+seed	340518	rooms	138	grid	135	hallCol	0
+ROOM	0	Normal_R0C0	Normal	132	88	176	124	med_bay
+ROOM	1	Small_R0C1	Small	187	88	215	112	coolant_tanks
+ROOM	2	Small_R0C2	Small	227	88	255	112	coolant_tanks
+ROOM	3	Small_R0C3	Small	267	88	295	112	coolant_tanks
+ROOM	4	Small_R0C4	Small	306	88	334	112	tool_wall
+ROOM	5	XXL_R0C5	XXL	345	88	461	168	grand_biodome
+ROOM	6	Small_R0C6	Small	472	88	500	112	crate_depot
+ROOM	7	Small_R0C7	Small	511	88	539	112	coolant_tanks
+ROOM	8	XL_R0C8	XL	551	88	643	156	fusion_reactor
+ROOM	9	Small_R0C9	Small	654	88	682	112	tool_wall
+ROOM	10	Small_R0C10	Small	693	88	721	112	coolant_tanks
+ROOM	11	Normal_R0C11	Normal	732	88	776	124	hydro_lab
+ROOM	12	Large_R0C12	Large	788	88	852	140	workshop
+ROOM	13	Small_R0C13	Small	864	88	892	112	coolant_tanks
+ROOM	14	Small_R1C0	Small	132	170	160	194	coolant_tanks
+ROOM	15	XXL_R1C1	XXL	172	170	288	250	archive_vault
+ROOM	16	Small_R1C2	Small	300	170	328	194	coolant_tanks
+ROOM	17	XL_R1C3	XL	340	170	432	238	smelter
+ROOM	18	Small_R1C4	Small	444	170	472	194	crate_depot
+ROOM	19	Normal_R1C5	Normal	484	170	528	206	server_racks
+ROOM	20	XXL_R1C6	XXL	540	170	656	250	arc_reactor
+ROOM	21	Small_R1C7	Small	668	170	696	194	crate_depot
+ROOM	22	Small_R1C8	Small	708	170	736	194	tool_wall
+ROOM	23	Large_R1C9	Large	748	170	812	222	workshop
+ROOM	24	Small_R1C10	Small	824	170	852	194	coolant_tanks
+ROOM	25	Small_R1C11	Small	864	170	892	194	crate_depot
+ROOM	26	Small_R2C0	Small	132	252	160	276	coolant_tanks
+ROOM	27	Small_R2C1	Small	173	252	201	276	coolant_tanks
+ROOM	28	Small_R2C2	Small	214	252	242	276	crate_depot
+ROOM	29	Small_R2C3	Small	255	252	283	276	tool_wall
+ROOM	30	Small_R2C4	Small	296	252	324	276	crate_depot
+ROOM	31	Small_R2C5	Small	337	252	365	276	tool_wall
+ROOM	32	Large_R2C6	Large	378	252	442	304	server_hall
+ROOM	33	Small_R2C7	Small	455	252	483	276	tool_wall
+ROOM	34	Large_R2C8	Large	496	252	560	304	server_hall
+ROOM	35	XXL_R2C9	XXL	573	252	689	332	grand_biodome
+ROOM	36	Small_R2C10	Small	702	252	730	276	tool_wall
+ROOM	37	Normal_R2C11	Normal	743	252	787	288	hydro_lab
+ROOM	38	XL_R2C12	XL	800	252	892	320	botanical_atrium
+ROOM	39	Small_R3C0	Small	132	334	160	358	crate_depot
+ROOM	40	Normal_R3C1	Normal	171	334	215	370	med_bay
+ROOM	41	XL_R3C2	XL	226	334	318	402	fusion_reactor
+ROOM	42	Small_R3C3	Small	330	334	358	358	crate_depot
+ROOM	43	Small_R3C4	Small	369	334	397	358	crate_depot
+ROOM	44	Small_R3C5	Small	408	334	436	358	tool_wall
+ROOM	45	Small_R3C6	Small	447	334	475	358	coolant_tanks
+ROOM	46	Small_R3C7	Small	487	334	515	358	tool_wall
+ROOM	47	Normal_R3C8	Normal	527	334	571	370	med_bay
+ROOM	48	Large_R3C9	Large	582	334	646	386	workshop
+ROOM	49	Small_R3C10	Small	657	334	685	358	coolant_tanks
+ROOM	50	Small_R3C11	Small	697	334	725	358	crate_depot
+ROOM	51	Small_R3C12	Small	736	334	764	358	crate_depot
+ROOM	52	XXL_R3C13	XXL	776	334	892	414	archive_vault
+ROOM	53	Small_R4C0	Small	132	416	160	440	coolant_tanks
+ROOM	54	Small_R4C1	Small	172	416	200	440	crate_depot
+ROOM	55	XXL_R4C2	XXL	212	416	328	496	grand_biodome
+ROOM	56	Small_R4C3	Small	339	416	367	440	tool_wall
+ROOM	57	Small_R4C4	Small	379	416	407	440	tool_wall
+ROOM	58	Normal_R4C5	Normal	418	416	462	452	hydro_lab
+ROOM	59	Large_R4C6	Large	474	416	538	468	workshop
+ROOM	60	Small_R4C7	Small	549	416	577	440	crate_depot
+ROOM	61	Normal_R4C8	Normal	589	416	633	452	server_racks
+ROOM	62	Small_R4C9	Small	645	416	673	440	crate_depot
+ROOM	63	Large_R4C10	Large	685	416	749	468	server_hall
+ROOM	64	XL_R4C11	XL	760	416	852	484	botanical_atrium
+ROOM	65	Small_R4C12	Small	864	416	892	440	crate_depot
+ROOM	66	Small_R5C0	Small	132	498	160	522	coolant_tanks
+ROOM	67	Small_R5C1	Small	170	498	198	522	tool_wall
+ROOM	68	Small_R5C2	Small	208	498	236	522	coolant_tanks
+ROOM	69	Small_R5C3	Small	246	498	274	522	tool_wall
+ROOM	70	Normal_R5C4	Normal	284	498	328	534	server_racks
+ROOM	71	Small_R5C5	Small	338	498	366	522	tool_wall
+ROOM	72	XXL_R5C6	XXL	376	498	492	578	arc_reactor
+ROOM	73	Large_R5C7	Large	502	498	566	550	greenhouse
+ROOM	74	Small_R5C8	Small	576	498	604	522	coolant_tanks
+ROOM	75	Large_R5C9	Large	614	498	678	550	greenhouse
+ROOM	76	Large_R5C10	Large	688	498	752	550	server_hall
+ROOM	77	XL_R5C11	XL	762	498	854	566	fusion_reactor
+ROOM	78	Small_R5C12	Small	864	498	892	522	coolant_tanks
+ROOM	79	Normal_R6C0	Normal	132	580	176	616	server_racks
+ROOM	80	Small_R6C1	Small	188	580	216	604	coolant_tanks
+ROOM	81	Small_R6C2	Small	227	580	255	604	coolant_tanks
+ROOM	82	Small_R6C3	Small	266	580	294	604	tool_wall
+ROOM	83	XXL_R6C4	XXL	305	580	421	660	archive_vault
+ROOM	84	Small_R6C5	Small	432	580	460	604	coolant_tanks
+ROOM	85	Small_R6C6	Small	472	580	500	604	coolant_tanks
+ROOM	86	Small_R6C7	Small	511	580	539	604	crate_depot
+ROOM	87	Small_R6C8	Small	551	580	579	604	coolant_tanks
+ROOM	88	Normal_R6C9	Normal	590	580	634	616	med_bay
+ROOM	89	Small_R6C10	Small	645	580	673	604	coolant_tanks
+ROOM	90	Large_R6C11	Large	685	580	749	632	server_hall
+ROOM	91	XL_R6C12	XL	760	580	852	648	smelter
+ROOM	92	Small_R6C13	Small	864	580	892	604	crate_depot
+ROOM	93	Small_R7C0	Small	132	662	160	686	tool_wall
+ROOM	94	Small_R7C1	Small	172	662	200	686	coolant_tanks
+ROOM	95	Small_R7C2	Small	212	662	240	686	tool_wall
+ROOM	96	XL_R7C3	XL	252	662	344	730	botanical_atrium
+ROOM	97	Small_R7C4	Small	356	662	384	686	crate_depot
+ROOM	98	Large_R7C5	Large	395	662	459	714	greenhouse
+ROOM	99	Small_R7C6	Small	470	662	498	686	crate_depot
+ROOM	100	Small_R7C7	Small	509	662	537	686	tool_wall
+ROOM	101	Small_R7C8	Small	548	662	576	686	crate_depot
+ROOM	102	Small_R7C9	Small	587	662	615	686	crate_depot
+ROOM	103	Small_R7C10	Small	626	662	654	686	tool_wall
+ROOM	104	Normal_R7C11	Normal	665	662	709	698	med_bay
+ROOM	105	XXL_R7C12	XXL	720	662	836	742	grand_biodome
+ROOM	106	Normal_R7C13	Normal	848	662	892	698	hydro_lab
+ROOM	107	Small_R8C0	Small	132	744	160	768	crate_depot
+ROOM	108	Small_R8C1	Small	171	744	199	768	crate_depot
+ROOM	109	Normal_R8C2	Normal	210	744	254	780	server_racks
+ROOM	110	Small_R8C3	Small	265	744	293	768	crate_depot
+ROOM	111	XL_R8C4	XL	305	744	397	812	smelter
+ROOM	112	Small_R8C5	Small	408	744	436	768	tool_wall
+ROOM	113	XXL_R8C6	XXL	448	744	564	824	arc_reactor
+ROOM	114	Small_R8C7	Small	576	744	604	768	crate_depot
+ROOM	115	Large_R8C8	Large	616	744	680	796	workshop
+ROOM	116	Normal_R8C9	Normal	691	744	735	780	server_racks
+ROOM	117	Small_R8C10	Small	747	744	775	768	tool_wall
+ROOM	118	Small_R8C11	Small	786	744	814	768	crate_depot
+ROOM	119	Small_R8C12	Small	825	744	853	768	tool_wall
+ROOM	120	Small_R8C13	Small	864	744	892	768	coolant_tanks
+ROOM	121	XL_R9C0	XL	132	826	224	894	fusion_reactor
+ROOM	122	Small_R9C1	Small	236	826	264	850	tool_wall
+ROOM	123	Large_R9C2	Large	275	826	339	878	greenhouse
+ROOM	124	Normal_R9C3	Normal	350	826	394	862	med_bay
+ROOM	125	Small_R9C4	Small	405	826	433	850	tool_wall
+ROOM	126	Small_R9C5	Small	444	826	472	850	crate_depot
+ROOM	127	XXL_R9C6	XXL	484	826	600	906	arc_reactor
+ROOM	128	Small_R9C7	Small	611	826	639	850	coolant_tanks
+ROOM	129	Small_R9C8	Small	651	826	679	850	tool_wall
+ROOM	130	Small_R9C9	Small	690	826	718	850	tool_wall
+ROOM	131	Normal_R9C10	Normal	729	826	773	862	hydro_lab
+ROOM	132	Small_R9C11	Small	785	826	813	850	tool_wall
+ROOM	133	Small_R9C12	Small	824	826	852	850	tool_wall
+ROOM	134	Small_R9C13	Small	864	826	892	850	crate_depot
+ROOM	135	Blue Spawn		28	498	124	524	
+ROOM	136	Red Spawn		900	498	996	524	
+ROOM	137	Lounge		8	928	1016	1016	
+LINK	61	62	Crouch	631	646	418	4
+LINK	119	120	Crouch	851	865	746	4
+LINK	97	98	Walk	382	396	664	12
+LINK	84	85	Walk	458	473	582	12
+LINK	70	71	Walk	326	339	500	9
+LINK	59	60	Walk	536	550	418	10
+LINK	8	9	Walk	641	655	90	12
+LINK	123	124	Walk	337	351	828	8
+LINK	29	30	Walk	281	297	254	10
+LINK	93	94	Crawl	158	173	664	2
+LINK	112	113	Walk	434	449	746	12
+LINK	104	105	Crawl	707	721	664	2
+LINK	4	5	Walk	332	346	90	9
+LINK	135	66	Walk	122	133	500	12
+LINK	87	88	Crouch	577	591	582	4
+LINK	64	65	Walk	850	865	418	12
+LINK	127	128	Walk	598	612	828	11
+LINK	6	7	Walk	498	512	90	10
+LINK	121	122	Walk	222	237	828	11
+LINK	91	92	Walk	850	865	582	8
+LINK	128	129	Walk	637	652	828	12
+LINK	79	80	Walk	174	189	582	10
+LINK	27	28	Walk	199	215	254	8
+LINK	37	38	Walk	785	801	254	8
+LINK	101	102	Walk	574	588	664	10
+LINK	0	1	Walk	174	188	90	9
+LINK	57	58	Walk	405	419	418	9
+LINK	102	103	Walk	613	627	664	10
+LINK	39	40	Walk	158	172	336	8
+LINK	40	41	Walk	213	227	336	11
+LINK	2	3	Walk	253	268	90	8
+LINK	89	90	Walk	671	686	582	12
+LINK	33	34	Crawl	481	497	254	2
+LINK	17	18	Walk	430	445	172	11
+LINK	24	25	Barbed	850	865	172	10
+LINK	3	4	Walk	293	307	90	11
+LINK	71	72	Walk	364	377	500	10
+LINK	10	11	Walk	719	733	90	8
+LINK	31	32	Walk	363	379	254	9
+LINK	54	55	Walk	198	213	418	8
+LINK	19	20	Walk	526	541	172	9
+LINK	56	57	Walk	365	380	418	8
+LINK	22	23	Walk	734	749	172	12
+LINK	125	126	Walk	431	445	828	12
+LINK	115	116	Walk	678	692	746	8
+LINK	85	86	Walk	498	512	582	10
+LINK	86	87	Walk	537	552	582	8
+LINK	46	47	Walk	513	528	336	8
+LINK	20	21	Walk	654	669	172	9
+LINK	67	68	Barbed	196	209	500	8
+LINK	60	61	Barbed	575	590	418	12
+LINK	35	36	Walk	687	703	254	10
+LINK	14	15	Crouch	158	173	172	4
+LINK	23	24	Walk	810	825	172	12
+LINK	118	119	Walk	812	826	746	11
+LINK	28	29	Crawl	240	256	254	2
+LINK	81	82	Walk	253	267	582	8
+LINK	30	31	Walk	322	338	254	11
+LINK	105	106	Walk	834	849	664	10
+LINK	53	54	Walk	158	173	418	11
+LINK	111	112	Walk	395	409	746	9
+LINK	117	118	Barbed	773	787	746	10
+LINK	63	64	Crawl	747	761	418	2
+LINK	122	123	Crouch	262	276	828	4
+LINK	68	69	Walk	234	247	500	8
+LINK	5	6	Crouch	459	473	90	4
+LINK	103	104	Walk	652	666	664	9
+LINK	126	127	Walk	470	485	828	11
+LINK	42	43	Walk	356	370	336	9
+LINK	78	136	Walk	890	901	500	12
+LINK	109	110	Walk	252	266	746	12
+LINK	41	42	Walk	316	331	336	11
+LINK	74	75	Walk	602	615	500	12
+LINK	75	76	Walk	676	689	500	11
+LINK	96	97	Walk	342	357	664	8
+LINK	88	89	Walk	632	646	582	9
+LINK	72	73	Walk	490	503	500	12
+LINK	124	125	Crouch	392	406	828	4
+LINK	45	46	Walk	473	488	336	10
+LINK	90	91	Walk	747	761	582	8
+LINK	58	59	Walk	460	475	418	11
+LINK	110	111	Walk	291	306	746	12
+LINK	21	22	Walk	694	709	172	10
+LINK	129	130	Walk	677	691	828	8
+LINK	15	16	Crouch	286	301	172	4
+LINK	62	63	Barbed	671	686	418	9
+LINK	7	8	Walk	537	552	90	11
+LINK	77	78	Walk	852	865	500	11
+LINK	12	13	Walk	850	865	90	9
+LINK	113	114	Walk	562	577	746	9
+LINK	116	117	Barbed	733	748	746	9
+LINK	18	19	Crawl	470	485	172	2
+LINK	114	115	Walk	602	617	746	10
+LINK	26	27	Walk	158	174	254	12
+LINK	50	51	Walk	723	737	336	10
+LINK	1	2	Walk	213	228	90	9
+LINK	94	95	Walk	198	213	664	10
+LINK	47	48	Walk	569	583	336	12
+LINK	36	37	Walk	728	744	254	12
+LINK	95	96	Walk	238	253	664	10
+LINK	108	109	Crouch	197	211	746	4
+LINK	76	77	Walk	750	763	500	12
+LINK	80	81	Barbed	214	228	582	8
+LINK	73	74	Walk	564	577	500	11
+LINK	130	131	Walk	716	730	828	10
+LINK	51	52	Walk	762	777	336	12
+LINK	66	67	Walk	158	171	500	12
+LINK	49	50	Crouch	683	698	336	4
+LINK	83	84	Crouch	419	433	582	4
+LINK	48	49	Walk	644	658	336	12
+LINK	43	44	Walk	395	409	336	10
+LINK	118	132	Rope	796	800	746	82
+LINK	86	100	Rope	524	528	582	82
+LINK	14	26	Rope	150	154	172	82
+LINK	4	16	Rope	311	315	90	82
+LINK	54	67	Rope	189	193	418	82
+LINK	10	22	Rope	712	716	90	82
+LINK	94	108	Rope	178	182	664	82
+LINK	112	125	Rope	423	427	746	82
+LINK	56	71	Rope	352	356	418	82
+LINK	119	133	Rope	837	841	746	82
+LINK	36	50	Rope	713	717	254	82
+LINK	120	134	Rope	882	886	746	82
+LINK	9	21	Rope	673	677	90	82
+LINK	85	99	Rope	481	485	582	82
+LINK	39	53	Rope	149	153	336	82
+LINK	43	57	Rope	385	389	336	82
+LINK	31	42	Rope	348	352	254	82
+LINK	13	25	Rope	874	878	90	82
+LINK	18	33	Rope	459	463	172	82
+LINK	49	62	Rope	664	668	336	82
+LINK	102	114	Rope	594	598	664	82
+LINK	78	92	Rope	878	882	500	82
+LINK	81	95	Rope	231	235	582	82
+LINK	87	101	Rope	557	561	582	82
+LINK	93	107	Rope	138	142	664	82
+ROPE	118	132	286.5	234	318	796	5	746	828
+ROPE	86	100	14.5	70	154	524	5	582	664
+ROPE	14	26	-359.5	-340	-256	150	5	172	254
+ROPE	4	16	-198.5	-422	-338	311	5	90	172
+ROPE	54	67	-320.5	-94	-10	189	5	418	500
+ROPE	10	22	202.5	-422	-338	712	5	90	172
+ROPE	94	108	-331.5	152	236	178	5	664	746
+ROPE	112	125	-86.5	234	318	423	5	746	828
+ROPE	56	71	-157.5	-94	-10	352	5	418	500
+ROPE	119	133	327.5	234	318	837	5	746	828
+ROPE	36	50	203.5	-258	-174	713	5	254	336
+ROPE	120	134	372.5	234	318	882	5	746	828
+ROPE	9	21	163.5	-422	-338	673	5	90	172
+ROPE	85	99	-28.5	70	154	481	5	582	664
+ROPE	39	53	-360.5	-176	-92	149	5	336	418
+ROPE	43	57	-124.5	-176	-92	385	5	336	418
+ROPE	31	42	-161.5	-258	-174	348	5	254	336
+ROPE	13	25	364.5	-422	-338	874	5	90	172
+ROPE	18	33	-50.5	-340	-256	459	5	172	254
+ROPE	49	62	154.5	-176	-92	664	5	336	418
+ROPE	102	114	84.5	152	236	594	5	664	746
+ROPE	78	92	368.5	-12	72	878	5	500	582
+ROPE	81	95	-278.5	70	154	231	5	582	664
+ROPE	87	101	47.5	70	154	557	5	582	664
+ROPE	93	107	-371.5	152	236	138	5	664	746
+VENT	32	46	489	492	254	336	4	82
+VENT	91	33	474	477	172	254	4	82
+FENCE	34	346	-335.2
+FENCE	49	-309	-7.2
+FENCE	50	71	-89.2
+FENCE	61	268.5	238.8
+FENCE	85	167	-89.2
+FENCE	90	229	238.8
+FENCE	102	-290.5	74.8
+ENT	medcrate	medcrate	8	73	520	581	True	0
+ENT	containercrate	containercrate	9	73	521	581	False	0
+ENT	lifepodchest	lifepodchest	20.5	71.05	532	581	False	0
+ENT	lifepodlight	lamp	13.5	83	525	581	False	0
+ENT	containercrate	containercrate	-95.5	237	416	745	False	0
+ENT	medcrate	medcrate	-95	237	417	745	False	0
+ENT	medcrate	medcrate	359	-419	871	89	True	0
+ENT	lifepodchest	lifepodchest	-337	237	175	745	False	0
+ENT	lifepodchest	lifepodchest	-321	237	191	745	False	0
+ENT	medcrate	medcrate	-320.5	235.05	191	745	True	0
+ENT	lifepodlight	lamp	-326.5	247	185	745	False	0
+ENT	containercrate	containercrate	-225.5	73	286	581	True	0
+ENT	medcrate	medcrate	-239	73	273	581	True	0
+ENT	medcrate	medcrate	-192	-337	320	171	True	0
+ENT	medcrate	medcrate	372	-337	884	171	True	0
+ENT	containercrate	containercrate	375	-337	887	171	True	0
+ENT	containercrate	containercrate	370.5	-338.95	882	171	True	0
+ENT	lifepodlight	lamp	366.5	-327	878	171	False	0
+ENT	containercrate	containercrate	-163.5	-9	348	499	True	0
+ENT	medcrate	medcrate	-166	-9	346	499	True	0
+ENT	glowplant	glowplant	-372.5	-92.75	139	417	True	0
+ENT	medcrate	medcrate	-367	-91	145	417	True	0
+ENT	medcrate	medcrate	360	-91	872	417	False	0
+ENT	lifepodchest	lifepodchest	372	-91	884	417	False	0
+ENT	containercrate	containercrate	363.5	-92.95	875	417	True	0
+ENT	containercrate	containercrate	149.5	-419	661	89	False	0
+ENT	medcrate	medcrate	153	-419	665	89	True	0
+ENT	glowplant	glowplant	188.5	-420.75	700	89	False	0
+ENT	medcrate	medcrate	190	-419	702	89	False	0
+ENT	lifepodchest	lifepodchest	54	155	566	663	False	0
+ENT	containercrate	containercrate	57	155	569	663	False	0
+ENT	containercrate	containercrate	53.5	153.05	565	663	True	0
+ENT	lifepodlight	lamp	50.5	165	562	663	False	0
+ENT	containercrate	containercrate	296.5	319	808	827	True	0
+ENT	medcrate	medcrate	281	319	793	827	True	0
+ENT	medcrate	medcrate	55	73	567	581	False	0
+ENT	medcrate	medcrate	-138	155	374	663	True	0
+ENT	containercrate	containercrate	-147	155	365	663	False	0
+ENT	medcrate	medcrate	-140.5	153.05	371	663	False	0
+ENT	containercrate	containercrate	-43.5	-255	468	253	False	0
+ENT	medcrate	medcrate	-45	-255	467	253	False	0
+ENT	glowplant	glowplant	71.5	-10.75	583	499	True	0
+ENT	medcrate	medcrate	74	-9	586	499	False	0
+ENT	containercrate	containercrate	-61	-337	451	171	True	0
+ENT	containercrate	containercrate	-56	-337	456	171	False	0
+ENT	medcrate	medcrate	-59.5	-338.95	452	171	False	0
+ENT	containercrate	containercrate	-85.5	-173	426	335	False	0
+ENT	medcrate	medcrate	-95	-173	417	335	False	0
+ENT	medcrate	medcrate	322	-337	834	171	False	0
+ENT	lifepodchest	lifepodchest	295	237	807	745	True	0
+ENT	lifepodchest	lifepodchest	295	237	807	745	False	0
+ENT	lifepodchest	lifepodchest	291.5	235.05	803	745	False	0
+ENT	lifepodlight	lamp	288.5	247	800	745	False	0
+ENT	containercrate	containercrate	158.5	319	670	827	True	0
+ENT	medcrate	medcrate	152	319	664	827	False	0
+ENT	glowplant	glowplant	-32.5	71.25	479	581	False	0
+ENT	medcrate	medcrate	-21	73	491	581	True	0
+ENT	lifepodchest	lifepodchest	175	-337	687	171	False	0
+ENT	medcrate	medcrate	171	-337	683	171	False	0
+ENT	lifepodchest	lifepodchest	173.5	-338.95	685	171	True	0
+ENT	lifepodlight	lamp	170.5	-327	682	171	False	0
+ENT	containercrate	containercrate	-112.5	-91	399	417	True	0
+ENT	medcrate	medcrate	-114	-91	398	417	False	0
+ENT	glowplant	glowplant	152.5	-174.75	664	335	False	0
+ENT	medcrate	medcrate	164	-173	676	335	False	0
+ENT	lifepodchest	lifepodchest	-174	-173	338	335	False	0
+ENT	medcrate	medcrate	-173	-173	339	335	True	0
+ENT	medcrate	medcrate	-169.5	-174.95	342	335	True	0
+ENT	lifepodlight	lamp	-167.5	-163	344	335	False	0
+ENT	containercrate	containercrate	133.5	155	645	663	True	0
+ENT	medcrate	medcrate	125	155	637	663	False	0
+ENT	medcrate	medcrate	-295	-9	217	499	True	0
+ENT	medcrate	medcrate	149	-91	661	417	False	0
+ENT	containercrate	containercrate	149	-91	661	417	False	0
+ENT	containercrate	containercrate	140.5	-92.95	652	417	True	0
+ENT	containercrate	containercrate	-168.5	-91	343	417	False	0
+ENT	medcrate	medcrate	-167	-91	345	417	False	0
+ENT	medcrate	medcrate	-368	-255	144	253	False	0
+ENT	medcrate	medcrate	-22	-419	490	89	True	0
+ENT	lifepodchest	lifepodchest	-22	-419	490	89	True	0
+ENT	medcrate	medcrate	-30.5	-420.95	481	89	False	0
+ENT	containercrate	containercrate	-243.5	-9	268	499	True	0
+ENT	medcrate	medcrate	-242	-9	270	499	True	0
+ENT	glowplant	glowplant	-277.5	-420.75	234	89	True	0
+ENT	medcrate	medcrate	-268	-419	244	89	False	0
+ENT	containercrate	containercrate	46	-91	558	417	True	0
+ENT	lifepodchest	lifepodchest	56	-91	568	417	False	0
+ENT	medcrate	medcrate	52.5	-92.95	564	417	True	0
+ENT	containercrate	containercrate	-241.5	-255	270	253	False	0
+ENT	medcrate	medcrate	-242	-255	270	253	True	0
+ENT	medcrate	medcrate	-69	73	443	581	True	0
+ENT	containercrate	containercrate	196	-173	708	335	True	0
+ENT	containercrate	containercrate	195	-173	707	335	True	0
+ENT	containercrate	containercrate	197.5	-174.95	709	335	True	0
+ENT	containercrate	containercrate	333.5	237	845	745	False	0
+ENT	medcrate	medcrate	320	237	832	745	False	0
+ENT	glowplant	glowplant	-332.5	153.25	179	663	True	0
+ENT	medcrate	medcrate	-320	155	192	663	False	0
+ENT	containercrate	containercrate	-35	155	477	663	True	0
+ENT	lifepodchest	lifepodchest	-18	155	494	663	False	0
+ENT	lifepodchest	lifepodchest	-20.5	153.05	491	663	False	0
+ENT	lifepodlight	lamp	-27.5	165	484	663	False	0
+ENT	containercrate	containercrate	-155.5	-255	356	253	False	0
+ENT	medcrate	medcrate	-168	-255	344	253	False	0
+ENT	glowplant	glowplant	-317.5	-420.75	194	89	False	0
+ENT	medcrate	medcrate	-313	-419	199	89	False	0
+ENT	containercrate	containercrate	240	-173	752	335	False	0
+ENT	containercrate	containercrate	233	-173	745	335	False	0
+ENT	lifepodchest	lifepodchest	238.5	-174.95	750	335	True	0
+ENT	lifepodlight	lamp	238.5	-163	750	335	False	0
+ENT	containercrate	containercrate	208.5	-337	720	171	True	0
+ENT	medcrate	medcrate	217	-337	729	171	False	0
+ENT	glowplant	glowplant	-372.5	-338.75	139	171	True	0
+ENT	medcrate	medcrate	-365	-337	147	171	True	0
+ENT	containercrate	containercrate	-229	237	283	745	False	0
+ENT	medcrate	medcrate	-226	237	286	745	False	0
+ENT	medcrate	medcrate	-236.5	235.05	275	745	True	0
+ENT	lifepodlight	lamp	-232.5	247	279	745	False	0
+ENT	containercrate	containercrate	2.5	155	514	663	False	0
+ENT	medcrate	medcrate	9	155	521	663	True	0
+ENT	medcrate	medcrate	-264	73	248	581	True	0
+ENT	lifepodchest	lifepodchest	-366	-173	146	335	False	0
+ENT	lifepodchest	lifepodchest	-369	-173	143	335	False	0
+ENT	lifepodchest	lifepodchest	-365.5	-174.95	146	335	True	0
+ENT	containercrate	containercrate	-95.5	319	416	827	False	0
+ENT	medcrate	medcrate	-97	319	415	827	True	0
+ENT	medcrate	medcrate	-230	-419	282	89	True	0
+ENT	lifepodchest	lifepodchest	94	155	606	663	True	0
+ENT	medcrate	medcrate	90	155	602	663	True	0
+ENT	lifepodchest	lifepodchest	95.5	153.05	607	663	False	0
+ENT	containercrate	containercrate	245.5	237	757	745	True	0
+ENT	medcrate	medcrate	248	237	760	745	False	0
+ENT	glowplant	glowplant	6.5	-420.75	518	89	True	0
+ENT	medcrate	medcrate	14	-419	526	89	False	0
+ENT	containercrate	containercrate	-60	319	452	827	False	0
+ENT	medcrate	medcrate	-58	319	454	827	False	0
+ENT	containercrate	containercrate	-47.5	317.05	464	827	False	0
+ENT	containercrate	containercrate	-13.5	-173	498	335	False	0
+ENT	medcrate	medcrate	-5	-173	507	335	False	0
+ENT	medcrate	medcrate	-50	-173	462	335	True	0
+ENT	containercrate	containercrate	365	319	877	827	False	0
+ENT	lifepodchest	lifepodchest	366	319	878	827	True	0
+ENT	lifepodchest	lifepodchest	360.5	317.05	872	827	True	0
+ENT	containercrate	containercrate	-261.5	319	250	827	True	0
+ENT	medcrate	medcrate	-256	319	256	827	False	0
+ENT	medcrate	medcrate	-328	-255	184	253	False	0
+ENT	containercrate	containercrate	-204	-255	308	253	False	0
+ENT	containercrate	containercrate	-198	-255	314	253	False	0
+ENT	containercrate	containercrate	-206.5	-256.95	305	253	True	0
+ENT	lifepodlight	lamp	-201.5	-245	310	253	False	0
+ENT	containercrate	containercrate	-364.5	155	147	663	True	0
+ENT	medcrate	medcrate	-360	155	152	663	False	0
+ENT	medcrate	medcrate	363	237	875	745	False	0
+ENT	medcrate	medcrate	-359	237	153	745	True	0
+ENT	lifepodchest	lifepodchest	-358	237	154	745	False	0
+ENT	containercrate	containercrate	-363.5	235.05	148	745	True	0
+ENT	containercrate	containercrate	-334.5	-9	177	499	False	0
+ENT	medcrate	medcrate	-327	-9	185	499	True	0
+ENT	glowplant	glowplant	-316.5	71.25	195	581	True	0
+ENT	medcrate	medcrate	-307	73	205	581	True	0
+ENT	medcrate	medcrate	-328	-91	184	417	False	0
+ENT	lifepodchest	lifepodchest	-331	-91	181	417	True	0
+ENT	containercrate	containercrate	-330.5	-92.95	181	417	False	0
+ENT	lifepodlight	lamp	-325.5	-81	186	417	False	0
+ENT	containercrate	containercrate	194.5	319	706	827	True	0
+ENT	medcrate	medcrate	198	319	710	827	True	0
+ENT	medcrate	medcrate	-362	-9	150	499	True	0
+ENT	containercrate	containercrate	71	237	583	745	True	0
+ENT	medcrate	medcrate	72	237	584	745	False	0
+ENT	lifepodchest	lifepodchest	73.5	235.05	585	745	False	0
+ENT	lifepodlight	lamp	78.5	247	590	745	False	0
+ENT	containercrate	containercrate	-291.5	155	220	663	True	0
+ENT	medcrate	medcrate	-291	155	221	663	False	0
+ENT	glowplant	glowplant	359.5	-10.75	871	499	True	0
+ENT	medcrate	medcrate	360	-9	872	499	True	0
+ENT	lifepodchest	lifepodchest	362	73	874	581	True	0
+ENT	medcrate	medcrate	375	73	887	581	False	0
+ENT	containercrate	containercrate	363.5	71.05	875	581	False	0
+ENT	lifepodlight	lamp	366.5	83	878	581	False	0
+ENT	containercrate	containercrate	197.5	-255	709	253	False	0
+ENT	medcrate	medcrate	210	-255	722	253	True	0
+ENT	glowplant	glowplant	140.5	71.25	652	581	True	0
+ENT	medcrate	medcrate	143	73	655	581	True	0
+ENT	medcrate	medcrate	-290	-255	222	253	False	0
+ENT	containercrate	containercrate	-289	-255	223	253	True	0
+ENT	containercrate	containercrate	-288.5	-256.95	223	253	True	0
+ENT	lifepodlight	lamp	-283.5	-245	228	253	False	0
+ENT	containercrate	containercrate	319.5	319	831	827	False	0
+ENT	medcrate	medcrate	320	319	832	827	False	0
+ENT	glowplant	glowplant	106.5	317.25	618	827	True	0
+ENT	medcrate	medcrate	113	319	625	827	True	0
+ENT	lifepodchest	lifepodchest	-135	-173	377	335	True	0
+ENT	containercrate	containercrate	-136	-173	376	335	True	0
+ENT	containercrate	containercrate	-132.5	-174.95	379	335	False	0
+ENT	containercrate	containercrate	-188.5	-419	323	89	True	0
+ENT	medcrate	medcrate	-187	-419	325	89	True	0
+ENT	containercrate	containercrate	-270.5	237	241	745	False	0
+ENT	medcrate	medcrate	-153	319	359	827	True	0
+ENT	medcrate	medcrate	-146	319	366	827	False	0
+ENT	lifepodchest	lifepodchest	-126.5	317.05	385	827	False	0
+ENT	glowplant	glowplant	-151.5	317.25	360	827	False	0
+ENT	glowplant	glowplant	224.5	317.25	736	827	True	0
+ENT	containercrate	containercrate	239.5	319	751	827	False	0
+ENT	medcrate	medcrate	252	319	764	827	False	0
+ENT	containercrate	containercrate	-213.5	-9	298	499	False	0
+ENT	medcrate	medcrate	-371	-419	141	89	True	0
+ENT	medcrate	medcrate	-360	-419	152	89	True	0
+ENT	lifepodchest	lifepodchest	-351.5	-420.95	160	89	False	0
+ENT	glowplant	glowplant	-369.5	-420.75	142	89	False	0
+ENT	glowplant	glowplant	227.5	-420.75	739	89	True	0
+ENT	containercrate	containercrate	231.5	-419	743	89	True	0
+ENT	medcrate	medcrate	258	-419	770	89	False	0
+ENT	containercrate	containercrate	5.5	-337	517	171	True	0
+ENT	medcrate	medcrate	91	73	603	581	False	0
+ENT	medcrate	medcrate	109	73	621	581	False	0
+ENT	lifepodchest	lifepodchest	99.5	71.05	611	581	False	0
+ENT	glowplant	glowplant	88.5	71.25	600	581	False	0
+ENT	glowplant	glowplant	-86.5	-92.75	425	417	True	0
+ENT	containercrate	containercrate	-61.5	-91	450	417	True	0
+ENT	medcrate	medcrate	-77	-91	435	417	True	0
+ENT	containercrate	containercrate	-367.5	73	144	581	False	0
+ENT	medcrate	medcrate	181	155	693	663	False	0
+ENT	medcrate	medcrate	166	155	678	663	True	0
+ENT	lifepodchest	lifepodchest	174.5	153.05	686	663	False	0
+ENT	glowplant	glowplant	163.5	153.25	675	663	False	0
+ENT	glowplant	glowplant	343.5	153.25	855	663	True	0
+ENT	containercrate	containercrate	362.5	155	874	663	True	0
+ENT	medcrate	medcrate	375	155	887	663	True	0
+ENT	containercrate	containercrate	101.5	-91	613	417	True	0
+ENT	medcrate	medcrate	-329	-173	183	335	True	0
+ENT	medcrate	medcrate	-307	-173	205	335	True	0
+ENT	lifepodchest	lifepodchest	-327.5	-174.95	184	335	False	0
+ENT	glowplant	glowplant	-330.5	-174.75	181	335	False	0
+ENT	glowplant	glowplant	238.5	-256.75	750	253	True	0
+ENT	containercrate	containercrate	245.5	-255	757	253	False	0
+ENT	medcrate	medcrate	265	-255	777	253	True	0
+ENT	containercrate	containercrate	193.5	237	705	745	True	0
+ENT	medcrate	medcrate	52	-173	564	335	True	0
+ENT	medcrate	medcrate	43	-173	555	335	False	0
+ENT	lifepodchest	lifepodchest	30.5	-174.95	542	335	False	0
+ENT	glowplant	glowplant	25.5	-174.75	537	335	False	0
+ENT	containercrate	containercrate	200.5	-9	712	499	True	0
+ENT	dropcapsule	dropcapsule	199.5	-12	711	499	False	0
+ENT	containercrate	containercrate	303.5	-419	815	89	False	0
+ENT	medcrate	medcrate	333	-419	845	89	True	0
+ENT	lifepodchest	lifepodchest	301.5	-420.95	813	89	False	0
+ENT	glowplant	glowplant	-229.5	317.25	282	827	True	0
+ENT	hydreed	hydreed	-183.5	318.6	328	827	True	0
+ENT	geotree	geotree	-204.5	319	307	827	False	0
+ENT	containercrate	containercrate	-182.5	319	329	827	False	0
+ENT	medcrate	medcrate	-215	319	297	827	True	0
+ENT	containercrate	containercrate	220.5	73	732	581	True	0
+ENT	dropcapsule	dropcapsule	200.5	70	712	581	True	0
+ENT	containercrate	containercrate	291.5	-337	803	171	False	0
+ENT	medcrate	medcrate	264	-337	776	171	True	0
+ENT	lifepodchest	lifepodchest	260.5	-338.95	772	171	True	0
+ENT	glowplant	glowplant	109.5	-10.75	621	499	True	0
+ENT	hydreed	hydreed	155.5	-9.4	667	499	True	0
+ENT	geotree	geotree	134.5	-9	646	499	False	0
+ENT	containercrate	containercrate	153.5	-9	665	499	False	0
+ENT	medcrate	medcrate	136	-9	648	499	True	0
+ENT	containercrate	containercrate	15.5	-255	527	253	False	0
+ENT	dropcapsule	dropcapsule	15.5	-258	527	253	False	0
+ENT	containercrate	containercrate	125.5	237	637	745	False	0
+ENT	medcrate	medcrate	136	237	648	745	False	0
+ENT	lifepodchest	lifepodchest	123.5	235.05	635	745	True	0
+ENT	glowplant	glowplant	-2.5	-10.75	509	499	True	0
+ENT	hydreed	hydreed	43.5	-9.4	555	499	True	0
+ENT	geotree	geotree	22.5	-9	534	499	False	0
+ENT	containercrate	containercrate	31.5	-9	543	499	True	0
+ENT	medcrate	medcrate	18	-9	530	499	True	0
+ENT	containercrate	containercrate	-80.5	-255	431	253	False	0
+ENT	dropcapsule	dropcapsule	-76.5	-258	435	253	True	0
+ENT	containercrate	containercrate	-17.5	-91	494	417	True	0
+ENT	medcrate	medcrate	-28	-91	484	417	True	0
+ENT	lifepodchest	lifepodchest	2.5	-92.95	514	417	True	0
+ENT	glowplant	glowplant	-109.5	153.25	402	663	True	0
+ENT	hydreed	hydreed	-63.5	154.6	448	663	True	0
+ENT	geotree	geotree	-84.5	155	427	663	False	0
+ENT	containercrate	containercrate	-73.5	155	438	663	True	0
+ENT	medcrate	medcrate	-68	155	444	663	False	0
+ENT	containercrate	containercrate	201.5	-91	713	417	True	0
+ENT	dropcapsule	dropcapsule	202.5	-94	714	417	True	0
+ENT	containercrate	containercrate	79.5	-173	591	335	False	0
+ENT	medcrate	medcrate	91	-173	603	335	True	0
+ENT	lifepodchest	lifepodchest	123.5	-174.95	635	335	True	0
+ENT	emissivecrystal	crystal_core	296.5	8	808	499	False	0
+ENT	containercrate	containercrate	325.5	-9	837	499	False	0
+ENT	medcrate	medcrate	290	-9	802	499	False	0
+ENT	glowplant	glowplant	-249.5	165.25	262	663	True	0
+ENT	glowplant	glowplant	-245.5	181.25	266	663	False	0
+ENT	glowplant	glowplant	-249.5	197.25	262	663	True	0
+ENT	ladder	ladder	-245.5	153.5	266	663	False	63
+ENT	containercrate	containercrate	-229.5	155	282	663	True	0
+ENT	medcrate	medcrate	-187	155	325	663	False	0
+ENT	containercrate	containercrate	-90.5	-337	421	171	False	0
+ENT	medcrate	medcrate	-150	-337	362	171	False	0
+ENT	emissivecrystal	crystal_core	-239.5	-156	272	335	False	0
+ENT	containercrate	containercrate	-275.5	-173	236	335	True	0
+ENT	medcrate	medcrate	-260	-173	252	335	True	0
+ENT	glowplant	glowplant	258.5	-80.75	770	417	True	0
+ENT	glowplant	glowplant	262.5	-64.75	774	417	False	0
+ENT	glowplant	glowplant	258.5	-48.75	770	417	True	0
+ENT	ladder	ladder	262.5	-92.5	774	417	False	63
+ENT	containercrate	containercrate	279.5	-91	791	417	False	0
+ENT	medcrate	medcrate	317	-91	829	417	False	0
+ENT	containercrate	containercrate	325.5	73	837	581	False	0
+ENT	medcrate	medcrate	261	73	773	581	False	0
+ENT	emissivecrystal	crystal_core	-333.5	336	178	827	False	0
+ENT	containercrate	containercrate	-340.5	319	171	827	False	0
+ENT	medcrate	medcrate	-374	319	138	827	True	0
+ENT	glowplant	glowplant	298.5	-244.75	810	253	True	0
+ENT	glowplant	glowplant	302.5	-228.75	814	253	False	0
+ENT	glowplant	glowplant	298.5	-212.75	810	253	True	0
+ENT	ladder	ladder	302.5	-256.5	814	253	False	63
+ENT	containercrate	containercrate	313.5	-255	825	253	True	0
+ENT	medcrate	medcrate	319	-255	831	253	True	0
+ENT	containercrate	containercrate	-139.5	237	372	745	True	0
+ENT	medcrate	medcrate	-180	237	332	745	True	0
+ENT	emissivecrystal	crystal_core	85.5	-402	597	89	False	0
+ENT	containercrate	containercrate	64.5	-419	576	89	False	0
+ENT	medcrate	medcrate	112	-419	624	89	True	0
+ENT	glowplant	glowplant	-156.5	-408.75	355	89	True	0
+ENT	glowplant	glowplant	-152.5	-393.75	359	89	False	0
+ENT	glowplant	glowplant	-156.5	-378.75	355	89	True	0
+ENT	glowplant	glowplant	-152.5	-363.75	359	89	False	0
+ENT	geotree	geotree	-155.5	-419	356	89	True	0
+ENT	hydreed	hydreed	-62.5	-419.4	449	89	False	0
+ENT	mushlight	mushlight	-108.5	-418	403	89	False	0
+ENT	ladder	ladder	-152.5	-420.5	359	89	False	75
+ENT	containercrate	containercrate	-85.5	-419	426	89	True	0
+ENT	medcrate	medcrate	-138	-419	374	89	False	0
+ENT	emissivecrystal	crystal_core	-5.5	254	506	745	False	0
+ENT	containercrate	containercrate	23.5	237	535	745	False	0
+ENT	medcrate	medcrate	-50	237	462	745	True	0
+ENT	containercrate	containercrate	-193.5	73	318	581	False	0
+ENT	lifepodchest	lifepodchest	-182.5	71.05	329	581	True	0
+ENT	medcrate	medcrate	-141	73	371	581	False	0
+ENT	glowplant	glowplant	71.5	-244.75	583	253	True	0
+ENT	glowplant	glowplant	75.5	-229.75	587	253	False	0
+ENT	glowplant	glowplant	71.5	-214.75	583	253	True	0
+ENT	glowplant	glowplant	75.5	-199.75	587	253	False	0
+ENT	geotree	geotree	72.5	-255	584	253	True	0
+ENT	hydreed	hydreed	165.5	-255.4	677	253	False	0
+ENT	mushlight	mushlight	119.5	-254	631	253	False	0
+ENT	ladder	ladder	75.5	-256.5	587	253	False	75
+ENT	containercrate	containercrate	68.5	-255	580	253	True	0
+ENT	medcrate	medcrate	105	-255	617	253	False	0
+ENT	emissivecrystal	crystal_core	30.5	336	542	827	False	0
+ENT	containercrate	containercrate	-9.5	319	502	827	False	0
+ENT	medcrate	medcrate	78	319	590	827	True	0
+ENT	containercrate	containercrate	-293.5	-337	218	171	True	0
+ENT	lifepodchest	lifepodchest	-253.5	-338.95	258	171	False	0
+ENT	medcrate	medcrate	-268	-337	244	171	False	0
+ENT	glowplant	glowplant	-289.5	-80.75	222	417	True	0
+ENT	glowplant	glowplant	-285.5	-65.75	226	417	False	0
+ENT	glowplant	glowplant	-289.5	-50.75	222	417	True	0
+ENT	glowplant	glowplant	-285.5	-35.75	226	417	False	0
+ENT	geotree	geotree	-288.5	-91	223	417	True	0
+ENT	hydreed	hydreed	-195.5	-91.4	316	417	False	0
+ENT	mushlight	mushlight	-241.5	-90	270	417	False	0
+ENT	ladder	ladder	-285.5	-92.5	226	417	False	75
+ENT	containercrate	containercrate	-217.5	-91	294	417	True	0
+ENT	medcrate	medcrate	-264	-91	248	417	True	0
+ENT	emissivecrystal	crystal_core	86.5	-320	598	171	False	0
+ENT	containercrate	containercrate	49.5	-337	561	171	True	0
+ENT	medcrate	medcrate	49	-337	561	171	False	0
+ENT	containercrate	containercrate	320.5	-173	832	335	False	0
+ENT	lifepodchest	lifepodchest	275.5	-174.95	787	335	True	0
+ENT	medcrate	medcrate	275	-173	787	335	False	0
+ENT	glowplant	glowplant	218.5	165.25	730	663	True	0
+ENT	glowplant	glowplant	222.5	180.25	734	663	False	0
+ENT	glowplant	glowplant	218.5	195.25	730	663	True	0
+ENT	glowplant	glowplant	222.5	210.25	734	663	False	0
+ENT	geotree	geotree	219.5	155	731	663	True	0
+ENT	hydreed	hydreed	312.5	154.6	824	663	False	0
+ENT	mushlight	mushlight	266.5	156	778	663	False	0
+ENT	ladder	ladder	222.5	153.5	734	663	False	75
+ENT	containercrate	containercrate	298.5	155	810	663	False	0
+ENT	medcrate	medcrate	275	155	787	663	False	0
+ENT	emissivecrystal	crystal_core	-77.5	8	434	499	False	0
+ENT	containercrate	containercrate	-87.5	-9	424	499	False	0
+ENT	medcrate	medcrate	-69	-9	443	499	False	0
+ENT	lifepodlight	lamp	-371.5	-395	140	89	False	0
+ENT	lifepodlight	lamp	-349.5	-400	162	89	False	0
+ENT	lifepodlight	lamp	-316.5	-407	195	89	False	0
+ENT	lifepodlight	lamp	-276.5	-407	235	89	False	0
+ENT	lifepodlight	lamp	-236.5	-407	275	89	False	0
+ENT	lifepodlight	lamp	-197.5	-407	314	89	False	0
+ENT	lifepodlight	lamp	-158.5	-351	353	89	False	0
+ENT	lifepodlight	lamp	-131.5	-351	380	89	False	0
+ENT	lifepodlight	lamp	-103.5	-351	408	89	False	0
+ENT	lifepodlight	lamp	-76.5	-351	435	89	False	0
+ENT	lifepodlight	lamp	-31.5	-407	480	89	False	0
+ENT	lifepodlight	lamp	7.5	-407	519	89	False	0
+ENT	lifepodlight	lamp	47.5	-363	559	89	False	0
+ENT	lifepodlight	lamp	72.5	-364	584	89	False	0
+ENT	lifepodlight	lamp	98.5	-364	610	89	False	0
+ENT	lifepodlight	lamp	123.5	-363	635	89	False	0
+ENT	lifepodlight	lamp	150.5	-408	662	89	False	0
+ENT	lifepodlight	lamp	189.5	-407	701	89	False	0
+ENT	lifepodlight	lamp	228.5	-395	740	89	False	0
+ENT	lifepodlight	lamp	253.5	-395	765	89	False	0
+ENT	lifepodlight	lamp	284.5	-379	796	89	False	0
+ENT	lifepodlight	lamp	308.5	-390	820	89	False	0
+ENT	lifepodlight	lamp	333.5	-379	845	89	False	0
+ENT	lifepodlight	lamp	360.5	-413	872	89	False	0
+ENT	lifepodlight	lamp	-371.5	-325	140	171	False	0
+ENT	lifepodlight	lamp	-331.5	-331	180	171	False	0
+ENT	lifepodlight	lamp	-308.5	-269	203	171	False	0
+ENT	lifepodlight	lamp	-284.5	-269	227	171	False	0
+ENT	lifepodlight	lamp	-258.5	-269	253	171	False	0
+ENT	lifepodlight	lamp	-235.5	-331	276	171	False	0
+ENT	lifepodlight	lamp	-203.5	-325	308	171	False	0
+ENT	lifepodlight	lamp	-163.5	-281	348	171	False	0
+ENT	lifepodlight	lamp	-136.5	-281	375	171	False	0
+ENT	lifepodlight	lamp	-112.5	-281	399	171	False	0
+ENT	lifepodlight	lamp	-59.5	-325	452	171	False	0
+ENT	lifepodlight	lamp	-19.5	-321	492	171	False	0
+ENT	lifepodlight	lamp	5.5	-321	517	171	False	0
+ENT	lifepodlight	lamp	36.5	-269	548	171	False	0
+ENT	lifepodlight	lamp	60.5	-269	572	171	False	0
+ENT	lifepodlight	lamp	84.5	-269	596	171	False	0
+ENT	lifepodlight	lamp	107.5	-269	619	171	False	0
+ENT	lifepodlight	lamp	130.5	-269	642	171	False	0
+ENT	lifepodlight	lamp	164.5	-325	676	171	False	0
+ENT	lifepodlight	lamp	204.5	-326	716	171	False	0
+ENT	lifepodlight	lamp	244.5	-297	756	171	False	0
+ENT	lifepodlight	lamp	267.5	-297	779	171	False	0
+ENT	lifepodlight	lamp	290.5	-297	802	171	False	0
+ENT	lifepodlight	lamp	320.5	-325	832	171	False	0
+ENT	lifepodlight	lamp	360.5	-325	872	171	False	0
+ENT	lifepodlight	lamp	-371.5	-243	140	253	False	0
+ENT	lifepodlight	lamp	-330.5	-243	181	253	False	0
+ENT	lifepodlight	lamp	-289.5	-243	222	253	False	0
+ENT	lifepodlight	lamp	-248.5	-248	263	253	False	0
+ENT	lifepodlight	lamp	-207.5	-243	304	253	False	0
+ENT	lifepodlight	lamp	-166.5	-243	345	253	False	0
+ENT	lifepodlight	lamp	-125.5	-222	386	253	False	0
+ENT	lifepodlight	lamp	-97.5	-222	414	253	False	0
+ENT	lifepodlight	lamp	-48.5	-244	463	253	False	0
+ENT	lifepodlight	lamp	-7.5	-222	504	253	False	0
+ENT	lifepodlight	lamp	19.5	-222	531	253	False	0
+ENT	lifepodlight	lamp	41.5	-222	553	253	False	0
+ENT	lifepodlight	lamp	69.5	-187	581	253	False	0
+ENT	lifepodlight	lamp	97.5	-187	609	253	False	0
+ENT	lifepodlight	lamp	125.5	-187	637	253	False	0
+ENT	lifepodlight	lamp	151.5	-187	663	253	False	0
+ENT	lifepodlight	lamp	198.5	-243	710	253	False	0
+ENT	lifepodlight	lamp	239.5	-231	751	253	False	0
+ENT	lifepodlight	lamp	265.5	-231	777	253	False	0
+ENT	lifepodlight	lamp	296.5	-199	808	253	False	0
+ENT	lifepodlight	lamp	322.5	-199	834	253	False	0
+ENT	lifepodlight	lamp	347.5	-199	859	253	False	0
+ENT	lifepodlight	lamp	373.5	-199	885	253	False	0
+ENT	lifepodlight	lamp	-371.5	-161	140	335	False	0
+ENT	lifepodlight	lamp	-332.5	-149	179	335	False	0
+ENT	lifepodlight	lamp	-306.5	-149	205	335	False	0
+ENT	lifepodlight	lamp	-277.5	-117	234	335	False	0
+ENT	lifepodlight	lamp	-255.5	-118	256	335	False	0
+ENT	lifepodlight	lamp	-227.5	-118	284	335	False	0
+ENT	lifepodlight	lamp	-204.5	-117	307	335	False	0
+ENT	lifepodlight	lamp	-173.5	-161	338	335	False	0
+ENT	lifepodlight	lamp	-134.5	-161	377	335	False	0
+ENT	lifepodlight	lamp	-95.5	-166	416	335	False	0
+ENT	lifepodlight	lamp	-56.5	-161	455	335	False	0
+ENT	lifepodlight	lamp	-16.5	-161	495	335	False	0
+ENT	lifepodlight	lamp	23.5	-149	535	335	False	0
+ENT	lifepodlight	lamp	45.5	-154	557	335	False	0
+ENT	lifepodlight	lamp	78.5	-133	590	335	False	0
+ENT	lifepodlight	lamp	103.5	-133	615	335	False	0
+ENT	lifepodlight	lamp	153.5	-161	665	335	False	0
+ENT	lifepodlight	lamp	193.5	-161	705	335	False	0
+ENT	lifepodlight	lamp	232.5	-161	744	335	False	0
+ENT	lifepodlight	lamp	272.5	-167	784	335	False	0
+ENT	lifepodlight	lamp	300.5	-105	812	335	False	0
+ENT	lifepodlight	lamp	327.5	-105	839	335	False	0
+ENT	lifepodlight	lamp	351.5	-105	863	335	False	0
+ENT	lifepodlight	lamp	374.5	-105	886	335	False	0
+ENT	lifepodlight	lamp	-371.5	-79	140	417	False	0
+ENT	lifepodlight	lamp	-331.5	-79	180	417	False	0
+ENT	lifepodlight	lamp	-291.5	-23	220	417	False	0
+ENT	lifepodlight	lamp	-266.5	-23	245	417	False	0
+ENT	lifepodlight	lamp	-241.5	-23	270	417	False	0
+ENT	lifepodlight	lamp	-219.5	-23	292	417	False	0
+ENT	lifepodlight	lamp	-196.5	-23	315	417	False	0
+ENT	lifepodlight	lamp	-164.5	-79	347	417	False	0
+ENT	lifepodlight	lamp	-124.5	-79	387	417	False	0
+ENT	lifepodlight	lamp	-85.5	-67	426	417	False	0
+ENT	lifepodlight	lamp	-62.5	-67	449	417	False	0
+ENT	lifepodlight	lamp	-29.5	-51	482	417	False	0
+ENT	lifepodlight	lamp	-7.5	-51	504	417	False	0
+ENT	lifepodlight	lamp	18.5	-51	530	417	False	0
+ENT	lifepodlight	lamp	45.5	-79	557	417	False	0
+ENT	lifepodlight	lamp	85.5	-75	597	417	False	0
+ENT	lifepodlight	lamp	109.5	-75	621	417	False	0
+ENT	lifepodlight	lamp	141.5	-79	653	417	False	0
+ENT	lifepodlight	lamp	181.5	-58	693	417	False	0
+ENT	lifepodlight	lamp	206.5	-58	718	417	False	0
+ENT	lifepodlight	lamp	256.5	-35	768	417	False	0
+ENT	lifepodlight	lamp	280.5	-35	792	417	False	0
+ENT	lifepodlight	lamp	306.5	-35	818	417	False	0
+ENT	lifepodlight	lamp	334.5	-35	846	417	False	0
+ENT	lifepodlight	lamp	360.5	-79	872	417	False	0
+ENT	lifepodlight	lamp	-371.5	3	140	499	False	0
+ENT	lifepodlight	lamp	-333.5	3	178	499	False	0
+ENT	lifepodlight	lamp	-295.5	3	216	499	False	0
+ENT	lifepodlight	lamp	-257.5	-2	254	499	False	0
+ENT	lifepodlight	lamp	-219.5	7	292	499	False	0
+ENT	lifepodlight	lamp	-193.5	7	318	499	False	0
+ENT	lifepodlight	lamp	-165.5	3	346	499	False	0
+ENT	lifepodlight	lamp	-127.5	59	384	499	False	0
+ENT	lifepodlight	lamp	-101.5	59	410	499	False	0
+ENT	lifepodlight	lamp	-74.5	58	437	499	False	0
+ENT	lifepodlight	lamp	-50.5	59	461	499	False	0
+ENT	lifepodlight	lamp	-27.5	59	484	499	False	0
+ENT	lifepodlight	lamp	-1.5	31	510	499	False	0
+ENT	lifepodlight	lamp	25.5	31	537	499	False	0
+ENT	lifepodlight	lamp	72.5	3	584	499	False	0
+ENT	lifepodlight	lamp	110.5	31	622	499	False	0
+ENT	lifepodlight	lamp	134.5	31	646	499	False	0
+ENT	lifepodlight	lamp	157.5	31	669	499	False	0
+ENT	lifepodlight	lamp	184.5	24	696	499	False	0
+ENT	lifepodlight	lamp	212.5	24	724	499	False	0
+ENT	lifepodlight	lamp	258.5	47	770	499	False	0
+ENT	lifepodlight	lamp	285.5	46	797	499	False	0
+ENT	lifepodlight	lamp	308.5	46	820	499	False	0
+ENT	lifepodlight	lamp	333.5	47	845	499	False	0
+ENT	lifepodlight	lamp	360.5	3	872	499	False	0
+ENT	lifepodlight	lamp	-371.5	89	140	581	False	0
+ENT	lifepodlight	lamp	-348.5	96	163	581	False	0
+ENT	lifepodlight	lamp	-315.5	85	196	581	False	0
+ENT	lifepodlight	lamp	-276.5	85	235	581	False	0
+ENT	lifepodlight	lamp	-237.5	84	274	581	False	0
+ENT	lifepodlight	lamp	-198.5	79	313	581	False	0
+ENT	lifepodlight	lamp	-170.5	141	341	581	False	0
+ENT	lifepodlight	lamp	-142.5	141	369	581	False	0
+ENT	lifepodlight	lamp	-118.5	141	393	581	False	0
+ENT	lifepodlight	lamp	-71.5	85	440	581	False	0
+ENT	lifepodlight	lamp	-31.5	79	480	581	False	0
+ENT	lifepodlight	lamp	7.5	85	519	581	False	0
+ENT	lifepodlight	lamp	47.5	85	559	581	False	0
+ENT	lifepodlight	lamp	86.5	97	598	581	False	0
+ENT	lifepodlight	lamp	111.5	97	623	581	False	0
+ENT	lifepodlight	lamp	141.5	85	653	581	False	0
+ENT	lifepodlight	lamp	181.5	106	693	581	False	0
+ENT	lifepodlight	lamp	203.5	106	715	581	False	0
+ENT	lifepodlight	lamp	230.5	106	742	581	False	0
+ENT	lifepodlight	lamp	256.5	129	768	581	False	0
+ENT	lifepodlight	lamp	280.5	129	792	581	False	0
+ENT	lifepodlight	lamp	306.5	129	818	581	False	0
+ENT	lifepodlight	lamp	329.5	129	841	581	False	0
+ENT	lifepodlight	lamp	360.5	85	872	581	False	0
+ENT	lifepodlight	lamp	-371.5	167	140	663	False	0
+ENT	lifepodlight	lamp	-331.5	167	180	663	False	0
+ENT	lifepodlight	lamp	-291.5	167	220	663	False	0
+ENT	lifepodlight	lamp	-251.5	211	260	663	False	0
+ENT	lifepodlight	lamp	-226.5	211	285	663	False	0
+ENT	lifepodlight	lamp	-204.5	211	307	663	False	0
+ENT	lifepodlight	lamp	-176.5	211	335	663	False	0
+ENT	lifepodlight	lamp	-147.5	167	364	663	False	0
+ENT	lifepodlight	lamp	-108.5	195	403	663	False	0
+ENT	lifepodlight	lamp	-85.5	195	426	663	False	0
+ENT	lifepodlight	lamp	-63.5	195	448	663	False	0
+ENT	lifepodlight	lamp	-33.5	167	478	663	False	0
+ENT	lifepodlight	lamp	5.5	167	517	663	False	0
+ENT	lifepodlight	lamp	44.5	167	556	663	False	0
+ENT	lifepodlight	lamp	83.5	167	595	663	False	0
+ENT	lifepodlight	lamp	122.5	162	634	663	False	0
+ENT	lifepodlight	lamp	161.5	179	673	663	False	0
+ENT	lifepodlight	lamp	188.5	179	700	663	False	0
+ENT	lifepodlight	lamp	216.5	223	728	663	False	0
+ENT	lifepodlight	lamp	238.5	223	750	663	False	0
+ENT	lifepodlight	lamp	264.5	223	776	663	False	0
+ENT	lifepodlight	lamp	291.5	223	803	663	False	0
+ENT	lifepodlight	lamp	344.5	179	856	663	False	0
+ENT	lifepodlight	lamp	370.5	179	882	663	False	0
+ENT	lifepodlight	lamp	-371.5	249	140	745	False	0
+ENT	lifepodlight	lamp	-332.5	249	179	745	False	0
+ENT	lifepodlight	lamp	-293.5	253	218	745	False	0
+ENT	lifepodlight	lamp	-268.5	253	243	745	False	0
+ENT	lifepodlight	lamp	-238.5	249	273	745	False	0
+ENT	lifepodlight	lamp	-198.5	293	313	745	False	0
+ENT	lifepodlight	lamp	-172.5	293	339	745	False	0
+ENT	lifepodlight	lamp	-144.5	293	367	745	False	0
+ENT	lifepodlight	lamp	-95.5	249	416	745	False	0
+ENT	lifepodlight	lamp	-55.5	305	456	745	False	0
+ENT	lifepodlight	lamp	-31.5	305	480	745	False	0
+ENT	lifepodlight	lamp	-3.5	305	508	745	False	0
+ENT	lifepodlight	lamp	24.5	305	536	745	False	0
+ENT	lifepodlight	lamp	72.5	249	584	745	False	0
+ENT	lifepodlight	lamp	112.5	277	624	745	False	0
+ENT	lifepodlight	lamp	139.5	277	651	745	False	0
+ENT	lifepodlight	lamp	187.5	253	699	745	False	0
+ENT	lifepodlight	lamp	214.5	253	726	745	False	0
+ENT	lifepodlight	lamp	243.5	244	755	745	False	0
+ENT	lifepodlight	lamp	282.5	243	794	745	False	0
+ENT	lifepodlight	lamp	321.5	249	833	745	False	0
+ENT	lifepodlight	lamp	360.5	249	872	745	False	0
+ENT	lifepodlight	lamp	-371.5	375	140	827	False	0
+ENT	lifepodlight	lamp	-343.5	374	168	827	False	0
+ENT	lifepodlight	lamp	-315.5	374	196	827	False	0
+ENT	lifepodlight	lamp	-267.5	330	244	827	False	0
+ENT	lifepodlight	lamp	-228.5	359	283	827	False	0
+ENT	lifepodlight	lamp	-206.5	359	305	827	False	0
+ENT	lifepodlight	lamp	-181.5	359	330	827	False	0
+ENT	lifepodlight	lamp	-153.5	343	358	827	False	0
+ENT	lifepodlight	lamp	-129.5	339	382	827	False	0
+ENT	lifepodlight	lamp	-98.5	331	413	827	False	0
+ENT	lifepodlight	lamp	-59.5	331	452	827	False	0
+ENT	lifepodlight	lamp	-19.5	387	492	827	False	0
+ENT	lifepodlight	lamp	4.5	387	516	827	False	0
+ENT	lifepodlight	lamp	26.5	387	538	827	False	0
+ENT	lifepodlight	lamp	54.5	387	566	827	False	0
+ENT	lifepodlight	lamp	77.5	387	589	827	False	0
+ENT	lifepodlight	lamp	107.5	331	619	827	False	0
+ENT	lifepodlight	lamp	147.5	330	659	827	False	0
+ENT	lifepodlight	lamp	186.5	326	698	827	False	0
+ENT	lifepodlight	lamp	225.5	343	737	827	False	0
+ENT	lifepodlight	lamp	248.5	343	760	827	False	0
+ENT	lifepodlight	lamp	281.5	331	793	827	False	0
+ENT	lifepodlight	lamp	320.5	331	832	827	False	0
+ENT	lifepodlight	lamp	360.5	331	872	827	False	0
+ENT	lifepodlight	lamp	-475.5	5	36	499	False	0
+ENT	lifepodlight	lamp	-453.5	5	58	499	False	0
+ENT	lifepodlight	lamp	-427.5	5	84	499	False	0
+ENT	lifepodlight	lamp	-399.5	5	112	499	False	0
+ENT	lifepodlight	lamp	396.5	5	908	499	False	0
+ENT	lifepodlight	lamp	419.5	5	931	499	False	0
+ENT	lifepodlight	lamp	444.5	5	956	499	False	0
+ENT	lifepodlight	lamp	466.5	5	978	499	False	0
+ENT	lifepodlight	lamp	-495.5	497	16	929	False	0
+ENT	lifepodlight	lamp	-471.5	497	40	929	False	0
+ENT	lifepodlight	lamp	-446.5	497	65	929	False	0
+ENT	lifepodlight	lamp	-420.5	497	91	929	False	0
+ENT	lifepodlight	lamp	-397.5	497	114	929	False	0
+ENT	lifepodlight	lamp	-371.5	497	140	929	False	0
+ENT	lifepodlight	lamp	-343.5	497	168	929	False	0
+ENT	lifepodlight	lamp	-320.5	497	191	929	False	0
+ENT	lifepodlight	lamp	-292.5	497	219	929	False	0
+ENT	lifepodlight	lamp	-264.5	497	247	929	False	0
+ENT	lifepodlight	lamp	-239.5	497	272	929	False	0
+ENT	lifepodlight	lamp	-213.5	497	298	929	False	0
+ENT	lifepodlight	lamp	-190.5	497	321	929	False	0
+ENT	lifepodlight	lamp	-163.5	497	348	929	False	0
+ENT	lifepodlight	lamp	-138.5	497	373	929	False	0
+ENT	lifepodlight	lamp	-114.5	497	397	929	False	0
+ENT	lifepodlight	lamp	-90.5	497	421	929	False	0
+ENT	lifepodlight	lamp	-63.5	497	448	929	False	0
+ENT	lifepodlight	lamp	-40.5	497	471	929	False	0
+ENT	lifepodlight	lamp	-12.5	497	499	929	False	0
+ENT	lifepodlight	lamp	11.5	497	523	929	False	0
+ENT	lifepodlight	lamp	38.5	497	550	929	False	0
+ENT	lifepodlight	lamp	63.5	497	575	929	False	0
+ENT	lifepodlight	lamp	91.5	497	603	929	False	0
+ENT	lifepodlight	lamp	117.5	497	629	929	False	0
+ENT	lifepodlight	lamp	142.5	497	654	929	False	0
+ENT	lifepodlight	lamp	167.5	497	679	929	False	0
+ENT	lifepodlight	lamp	195.5	497	707	929	False	0
+ENT	lifepodlight	lamp	222.5	497	734	929	False	0
+ENT	lifepodlight	lamp	244.5	497	756	929	False	0
+ENT	lifepodlight	lamp	269.5	497	781	929	False	0
+ENT	lifepodlight	lamp	291.5	497	803	929	False	0
+ENT	lifepodlight	lamp	319.5	497	831	929	False	0
+ENT	lifepodlight	lamp	343.5	497	855	929	False	0
+ENT	lifepodlight	lamp	370.5	497	882	929	False	0
+ENT	lifepodlight	lamp	398.5	497	910	929	False	0
+ENT	lifepodlight	lamp	421.5	497	933	929	False	0
+ENT	lifepodlight	lamp	443.5	497	955	929	False	0
+ENT	lifepodlight	lamp	469.5	497	981	929	False	0
+ENT	lifepodlight	lamp	493.5	497	1005	929	False	0
+ENT	lifepodlight	corridor_lamp	127.5	-92.5	639	417	False	0
+ENT	lifepodlight	corridor_lamp	346.5	235.5	858	745	False	0
+ENT	lifepodlight	corridor_lamp	-122.5	162.5	389	663	False	0
+ENT	lifepodlight	corridor_lamp	-45.5	80.5	466	581	False	0
+ENT	lifepodlight	corridor_lamp	-178.5	-4.5	333	499	False	0
+ENT	lifepodlight	corridor_lamp	31.5	-85.5	543	417	False	0
+ENT	lifepodlight	corridor_lamp	136.5	-411.5	648	89	False	0
+ENT	lifepodlight	corridor_lamp	-167.5	322.5	344	827	False	0
+ENT	lifepodlight	corridor_lamp	-222.5	-249.5	289	253	False	0
+ENT	lifepodlight	corridor_lamp	-345.5	152.5	166	663	False	0
+ENT	lifepodlight	corridor_lamp	-69.5	244.5	442	745	False	0
+ENT	lifepodlight	corridor_lamp	202.5	152.5	714	663	False	0
+ENT	lifepodlight	corridor_lamp	-172.5	-414.5	339	89	False	0
+ENT	lifepodlight	corridor_lamp	-383.5	-1.5	128	499	False	0
+ENT	lifepodlight	corridor_lamp	72.5	71.5	584	581	False	0
+ENT	lifepodlight	corridor_lamp	346.5	-83.5	858	417	False	0
+ENT	lifepodlight	corridor_lamp	93.5	325.5	605	827	False	0
+ENT	lifepodlight	corridor_lamp	-6.5	-413.5	505	89	False	0
+ENT	lifepodlight	corridor_lamp	-281.5	325.5	230	827	False	0
+ENT	lifepodlight	corridor_lamp	346.5	76.5	858	581	False	0
+ENT	lifepodlight	corridor_lamp	133.5	326.5	645	827	False	0
+ENT	lifepodlight	corridor_lamp	-329.5	78.5	182	581	False	0
+ENT	lifepodlight	corridor_lamp	-304.5	-251.5	207	253	False	0
+ENT	lifepodlight	corridor_lamp	281.5	-251.5	793	253	False	0
+ENT	lifepodlight	corridor_lamp	69.5	160.5	581	663	False	0
+ENT	lifepodlight	corridor_lamp	-330.5	-414.5	181	89	False	0
+ENT	lifepodlight	corridor_lamp	-99.5	-86.5	412	417	False	0
+ENT	lifepodlight	corridor_lamp	108.5	160.5	620	663	False	0
+ENT	lifepodlight	corridor_lamp	-346.5	-169.5	165	335	False	0
+ENT	lifepodlight	corridor_lamp	-291.5	-166.5	220	335	False	0
+ENT	lifepodlight	corridor_lamp	-250.5	-415.5	261	89	False	0
+ENT	lifepodlight	corridor_lamp	167.5	80.5	679	581	False	0
+ENT	lifepodlight	corridor_lamp	-22.5	-257.5	489	253	False	0
+ENT	lifepodlight	corridor_lamp	-73.5	-330.5	438	171	False	0
+ENT	lifepodlight	corridor_lamp	346.5	-331.5	858	171	False	0
+ENT	lifepodlight	corridor_lamp	-211.5	-412.5	300	89	False	0
+ENT	lifepodlight	corridor_lamp	-140.5	-3.5	371	499	False	0
+ENT	lifepodlight	corridor_lamp	214.5	-415.5	726	89	False	0
+ENT	lifepodlight	corridor_lamp	-140.5	-250.5	371	253	False	0
+ENT	lifepodlight	corridor_lamp	-305.5	-87.5	206	417	False	0
+ENT	lifepodlight	corridor_lamp	22.5	-332.5	534	171	False	0
+ENT	lifepodlight	corridor_lamp	-138.5	-87.5	373	417	False	0
+ENT	lifepodlight	corridor_lamp	230.5	-329.5	742	171	False	0
+ENT	lifepodlight	corridor_lamp	-73.5	326.5	438	827	False	0
+ENT	lifepodlight	corridor_lamp	173.5	240.5	685	745	False	0
+ENT	lifepodlight	corridor_lamp	-6.5	78.5	505	581	False	0
+ENT	lifepodlight	corridor_lamp	33.5	76.5	545	581	False	0
+ENT	lifepodlight	corridor_lamp	9.5	-169.5	521	335	False	0
+ENT	lifepodlight	corridor_lamp	150.5	-332.5	662	171	False	0
+ENT	lifepodlight	corridor_lamp	-308.5	-5.5	203	499	False	0
+ENT	lifepodlight	corridor_lamp	71.5	-83.5	583	417	False	0
+ENT	lifepodlight	corridor_lamp	183.5	-249.5	695	253	False	0
+ENT	lifepodlight	corridor_lamp	-345.5	-338.5	166	171	False	0
+ENT	lifepodlight	corridor_lamp	306.5	-329.5	818	171	False	0
+ENT	lifepodlight	corridor_lamp	307.5	243.5	819	745	False	0
+ENT	lifepodlight	corridor_lamp	-263.5	-257.5	248	253	False	0
+ENT	lifepodlight	corridor_lamp	-251.5	76.5	260	581	False	0
+ENT	lifepodlight	corridor_lamp	-181.5	-248.5	330	253	False	0
+ENT	lifepodlight	corridor_lamp	330.5	160.5	842	663	False	0
+ENT	lifepodlight	corridor_lamp	-345.5	-84.5	166	417	False	0
+ENT	lifepodlight	corridor_lamp	-109.5	241.5	402	745	False	0
+ENT	lifepodlight	corridor_lamp	268.5	242.5	780	745	False	0
+ENT	lifepodlight	corridor_lamp	242.5	-93.5	754	417	False	0
+ENT	lifepodlight	corridor_lamp	-242.5	317.5	269	827	False	0
+ENT	lifepodlight	corridor_lamp	-270.5	-5.5	241	499	False	0
+ENT	lifepodlight	corridor_lamp	-45.5	-420.5	466	89	False	0
+ENT	lifepodlight	corridor_lamp	147.5	159.5	659	663	False	0
+ENT	lifepodlight	corridor_lamp	-33.5	325.5	478	827	False	0
+ENT	lifepodlight	corridor_lamp	-148.5	-168.5	363	335	False	0
+ENT	lifepodlight	corridor_lamp	384.5	-1.5	896	499	False	0
+ENT	lifepodlight	corridor_lamp	-252.5	244.5	259	745	False	0
+ENT	lifepodlight	corridor_lamp	-187.5	-166.5	324	335	False	0
+ENT	lifepodlight	corridor_lamp	97.5	-1.5	609	499	False	0
+ENT	lifepodlight	corridor_lamp	171.5	-2.5	683	499	False	0
+ENT	lifepodlight	corridor_lamp	-161.5	158.5	350	663	False	0
+ENT	lifepodlight	corridor_lamp	127.5	77.5	639	581	False	0
+ENT	lifepodlight	corridor_lamp	-14.5	-1.5	497	499	False	0
+ENT	lifepodlight	corridor_lamp	-112.5	317.5	399	827	False	0
+ENT	lifepodlight	corridor_lamp	-30.5	-167.5	481	335	False	0
+ENT	lifepodlight	corridor_lamp	242.5	76.5	754	581	False	0
+ENT	lifepodlight	corridor_lamp	-43.5	-84.5	468	417	False	0
+ENT	lifepodlight	corridor_lamp	-212.5	244.5	299	745	False	0
+ENT	lifepodlight	corridor_lamp	190.5	-331.5	702	171	False	0
+ENT	lifepodlight	corridor_lamp	172.5	322.5	684	827	False	0
+ENT	lifepodlight	corridor_lamp	-217.5	-338.5	294	171	False	0
+ENT	lifepodlight	corridor_lamp	167.5	-86.5	679	417	False	0
+ENT	lifepodlight	corridor_lamp	33.5	-412.5	545	89	False	0
+ENT	lifepodlight	corridor_lamp	347.5	-2.5	859	499	False	0
+ENT	lifepodlight	corridor_lamp	346.5	-414.5	858	89	False	0
+ENT	lifepodlight	corridor_lamp	58.5	241.5	570	745	False	0
+ENT	lifepodlight	corridor_lamp	229.5	241.5	741	745	False	0
+ENT	lifepodlight	corridor_lamp	-33.5	-339.5	478	171	False	0
+ENT	lifepodlight	corridor_lamp	98.5	242.5	610	745	False	0
+ENT	lifepodlight	corridor_lamp	-345.5	-247.5	166	253	False	0
+ENT	lifepodlight	corridor_lamp	218.5	-167.5	730	335	False	0
+ENT	lifepodlight	corridor_lamp	-290.5	-414.5	221	89	False	0
+ENT	lifepodlight	corridor_lamp	-305.5	160.5	206	663	False	0
+ENT	lifepodlight	corridor_lamp	64.5	-165.5	576	335	False	0
+ENT	lifepodlight	corridor_lamp	224.5	-247.5	736	253	False	0
+ENT	lifepodlight	corridor_lamp	-265.5	160.5	246	663	False	0
+ENT	lifepodlight	corridor_lamp	-307.5	235.5	204	745	False	0
+ENT	lifepodlight	corridor_lamp	245.5	-1.5	757	499	False	0
+ENT	lifepodlight	corridor_lamp	-290.5	76.5	221	581	False	0
+ENT	lifepodlight	corridor_lamp	59.5	-2.5	571	499	False	0
+ENT	lifepodlight	corridor_lamp	211.5	324.5	723	827	False	0
+ENT	lifepodlight	corridor_lamp	258.5	-165.5	770	335	False	0
+ENT	lifepodlight	corridor_lamp	-346.5	-1.5	165	499	False	0
+ENT	lifepodlight	corridor_lamp	179.5	-174.5	691	335	False	0
+ENT	lifepodlight	corridor_lamp	-85.5	71.5	426	581	False	0
+ENT	lifepodlight	corridor_lamp	139.5	-165.5	651	335	False	0
+ENT	lifepodlight	corridor_lamp	-109.5	-167.5	402	335	False	0

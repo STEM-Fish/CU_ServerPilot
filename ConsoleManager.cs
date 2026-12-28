@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Reflection;
 using BepInEx.Configuration;
@@ -226,6 +226,8 @@ public static class ConsoleManager
     // 在世界指定位置生成物品（返回是否全部成功）
     internal static bool SpawnItemAt(string itemName, Vector2 worldPos, int count, float param)
     {
+        if (count <= 0) return true;
+        UndoManager.PushUndo("生成物品");
         int ok = 0;
         for (int i = 0; i < count; i++)
         {
